@@ -63,6 +63,13 @@ plant-disease-ai/
 └── tests/             API tests (pytest)
 ```
 
+## Download the model (Releases)
+
+The trained model file is too large for the repository, so it is published
+in [Releases](https://github.com/yashikk507-cmyk/Plant-disease-AI/releases).
+Download `plant_disease_cnn.keras` from the **v1.0** release and place it in
+the `models/` folder before running the app.
+
 ## Quick start
 
 **Windows:** double-click `RUN_WINDOWS.bat`
