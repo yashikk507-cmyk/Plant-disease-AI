@@ -1,0 +1,103 @@
+{
+ "architecture": "efficientnetv2b3",
+ "img_size": 224,
+ "num_classes": 269,
+ "species": 63,
+ "model_file_mb": 56.8,
+ "val_accuracy": 0.79,
+ "plain_val_accuracy": 0.7822,
+ "top3_accuracy": 0.9092,
+ "val_images": 5077,
+ "field_val_accuracy": 0.716,
+ "field_val_plain": 0.7133,
+ "field_top3": 0.904,
+ "field_species_accuracy": 0.856,
+ "field_val_images": 750,
+ "answered_rate_field": 0.7507,
+ "acc_when_answered_field": 0.8313,
+ "digigreen_field_test_acc": 0.4062,
+ "digigreen_field_test_images": 32,
+ "user_heldout_acc": 0.75,
+ "user_heldout_images": 4,
+ "new_species_val_accuracy": 0.7941,
+ "new_species_val_top3": 0.9508,
+ "new_species_val_images": 2360,
+ "overall_heldout_accuracy": 0.7829,
+ "overall_heldout_images": 8223,
+ "unknown_threshold": 0.5,
+ "inference": "4-view TTA (original, flips, centre crop) + duplicate-class merge; no species constraint (dev-selected)",
+ "previous_fixed5": {
+  "species": 50,
+  "classes": 203,
+  "field_val_accuracy": 0.5933,
+  "field_top3": 0.7253,
+  "lab_val_accuracy": 0.8383
+ },
+ "provenance": "FIXED8-KAGGLE 2026-12-24: same EfficientNetV2B3 224 backbone as FIXED7, head retrained on cached backbone features with 7,527 new Kaggle field images kept after MD5+dhash dedupe vs ALL held-out and existing train sets (no leakage): real tomato 3,549, mango 2,411, banana BLADE 679, PlantDoc new-only 471, Jalgaon 377, potato field new-only 40. PlantVillage lab zip skipped (lab/augmented, already trained); coarse potato labels (Bacteria/Fungi/Virus/Pest/Nematode) and banana Cordana/Pestalotiopsis skipped - no matching class. Checkpoint selected on dev (field_dev342 + kaggle_dev864), never on held-out. Held-out field 59.6% -> 71.6% top-1, top-3 80.4% -> 90.4%; lab 76.8% -> 79.0%; overall 75.9% -> 78.3%. 80% field top-1 still NOT reached; tomato field weakest at 49.5%.",
+ "per_species_field": {
+  "apple": {
+   "n": 67,
+   "acc": 0.7611940298507462
+  },
+  "banana": {
+   "n": 118,
+   "acc": 0.9067796610169492
+  },
+  "blueberry": {
+   "n": 29,
+   "acc": 0.7931034482758621
+  },
+  "cherry": {
+   "n": 14,
+   "acc": 0.5714285714285714
+  },
+  "corn": {
+   "n": 92,
+   "acc": 0.8043478260869565
+  },
+  "grape": {
+   "n": 33,
+   "acc": 0.7878787878787878
+  },
+  "peach": {
+   "n": 28,
+   "acc": 0.7857142857142857
+  },
+  "pepper": {
+   "n": 32,
+   "acc": 0.6875
+  },
+  "potato": {
+   "n": 54,
+   "acc": 0.5555555555555556
+  },
+  "raspberry": {
+   "n": 29,
+   "acc": 0.7931034482758621
+  },
+  "soybean": {
+   "n": 16,
+   "acc": 0.75
+  },
+  "squash": {
+   "n": 32,
+   "acc": 0.875
+  },
+  "strawberry": {
+   "n": 24,
+   "acc": 0.875
+  },
+  "tomato": {
+   "n": 182,
+   "acc": 0.4945054945054945
+  }
+ },
+ "previous_fixed7": {
+  "species": 63,
+  "classes": 269,
+  "field_val_accuracy": 0.596,
+  "field_top3": 0.804,
+  "lab_val_accuracy": 0.768,
+  "overall_heldout_accuracy": 0.759
+ }
+}

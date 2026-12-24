@@ -1,0 +1,10 @@
+# Inference model has no training-only augmentation layers, so it loads on
+# both old (TF 2.16/Keras 3.3) and new (TF 2.22/Keras 3.16, newer Python).
+# Upper bounds = versions actually tested; CPU only, all free/open-source.
+tensorflow-cpu>=2.16,<2.23
+keras>=3.3,<3.17
+numpy>=1.26,<3
+fastapi>=0.110,<1.0
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+pillow>=10.0

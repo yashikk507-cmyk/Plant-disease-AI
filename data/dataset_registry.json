@@ -1,0 +1,193 @@
+{
+ "current_trained_classes": 269,
+ "current_trained_species": 63,
+ "datasets": [
+  {
+   "access": "Free, no account (Hugging Face mohanty/PlantVillage)",
+   "adds_species": [
+    "apple",
+    "blueberry",
+    "cherry",
+    "corn",
+    "grape",
+    "orange",
+    "peach",
+    "bell pepper",
+    "potato",
+    "raspberry",
+    "soybean",
+    "squash",
+    "strawberry",
+    "tomato"
+   ],
+   "classes": 38,
+   "images": 54306,
+   "license": "CC BY-SA 3.0",
+   "name": "PlantVillage",
+   "species": 14,
+   "status": "IN USE"
+  },
+  {
+   "access": "Free, no account (GitHub pratikkayal/PlantDoc-Dataset)",
+   "adds_species": [],
+   "classes": 27,
+   "images": 2598,
+   "license": "CC BY 4.0",
+   "name": "PlantDoc",
+   "species": 13,
+   "status": "Roadmap step 1 - field photos, same species, improves real-world accuracy"
+  },
+  {
+   "access": "Free Kaggle account needed",
+   "adds_species": [
+    "cassava"
+   ],
+   "classes": 5,
+   "images": 21367,
+   "license": "Kaggle competition terms",
+   "name": "Cassava Leaf Disease",
+   "species": 1,
+   "status": "Roadmap"
+  },
+  {
+   "access": "Free Kaggle/Mendeley account",
+   "adds_species": [
+    "banana"
+   ],
+   "classes": 4,
+   "images": 1600,
+   "license": "Varies per set",
+   "name": "Banana leaf disease sets (BananaLSD / Mendeley)",
+   "species": 1,
+   "status": "Roadmap"
+  },
+  {
+   "access": "Free account",
+   "adds_species": [
+    "rice"
+   ],
+   "classes": 4,
+   "images": 5000,
+   "license": "Varies",
+   "name": "Rice Leaf Disease (Kaggle/Mendeley sets)",
+   "species": 1,
+   "status": "Roadmap"
+  },
+  {
+   "access": "Free download",
+   "adds_species": [
+    "sugarcane"
+   ],
+   "classes": 5,
+   "images": 6740,
+   "license": "CC BY 4.0",
+   "name": "Sugarcane Leaf Disease (Mendeley)",
+   "species": 1,
+   "status": "Roadmap"
+  },
+  {
+   "access": "Free download",
+   "adds_species": [
+    "mango"
+   ],
+   "classes": 8,
+   "images": 4000,
+   "license": "CC BY-NC (non-commercial)",
+   "name": "MangoLeafBD",
+   "species": 1,
+   "status": "Roadmap - non-commercial only"
+  },
+  {
+   "access": "Free account",
+   "adds_species": [
+    "wheat",
+    "cotton",
+    "tea",
+    "cucumber",
+    "guava",
+    "jute"
+   ],
+   "classes": 25,
+   "images": 20000,
+   "license": "Varies, check each",
+   "name": "Wheat / Cotton / Tea / Cucumber / Guava / Jute sets (Kaggle, Mendeley, Indian Crop Diseases)",
+   "species": 6,
+   "status": "Roadmap"
+  },
+  {
+   "access": "Free download",
+   "adds_species": [
+    "sunflower"
+   ],
+   "classes": 3,
+   "images": 467,
+   "license": "Mendeley terms",
+   "name": "BARI Sunflower",
+   "species": 1,
+   "status": "Roadmap"
+  },
+  {
+   "access": "Free download (Zenodo)",
+   "adds_species": [
+    "many - to be audited"
+   ],
+   "classes": 115,
+   "images": 11400,
+   "license": "Check Zenodo record",
+   "name": "PlantSeg",
+   "species": null,
+   "status": "Roadmap - many species, segmentation labels need conversion"
+  },
+  {
+   "access": "Gated on Hugging Face - free account + accept conditions",
+   "adds_species": [
+    "22 crops incl. several new"
+   ],
+   "classes": 97,
+   "images": 186495,
+   "license": "CC BY-NC 4.0 compilation",
+   "name": "LeafNet",
+   "species": 22,
+   "status": "Roadmap - biggest single jump, non-commercial"
+  },
+  {
+   "access": "Free Hugging Face download",
+   "adds_species": [
+    "to be audited"
+   ],
+   "classes": 215,
+   "images": 144751,
+   "license": "CC BY-SA 4.0 compilation",
+   "name": "Agri-Foundation-145k (Hugging Face)",
+   "species": null,
+   "status": "IN USE (partial repo: only A-G label folders present)"
+  },
+  {
+   "name": "Field5 overnight sourcing (2026-12-23/24)",
+   "access": "Free, no account (Hugging Face Project-AgML/Inria mirrors, Zenodo)",
+   "license": "Mostly CC BY 4.0; banana Tanzania CC0; some sets checked individually in work/field5/REPORT.md",
+   "species": 13,
+   "classes": 66,
+   "images": 38989,
+   "status": "IN USE - 13 new species + field photos for existing species",
+   "adds_species": [
+    "ash gourd",
+    "eggplant",
+    "fig",
+    "guava",
+    "jackfruit",
+    "lemon",
+    "luffa",
+    "okra",
+    "onion",
+    "papaya",
+    "pea",
+    "rice",
+    "watermelon"
+   ]
+  }
+ ],
+ "goal_species": 60,
+ "note": "Honest coverage: shipped model covers 50 distinct species / 203 classes (citrus merged into orange, same plant never counted twice). Sources actually used: PlantVillage, Agri-Foundation-145k (partial repo, A-G species folders only), Project-AgML per-crop sets. Val accuracy 87.2% with flip TTA (86.4% plain), top-3 96.4%, on 5,077 held-out images.",
+ "roadmap_summary": "50 species reached. Next: more field photos (PlantDoc), more images for weak classes (cassava, bean, broccoli), then 60+ species."
+}

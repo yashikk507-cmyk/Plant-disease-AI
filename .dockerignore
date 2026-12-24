@@ -1,0 +1,8 @@
+work/
+.venv/
+uploads/
+__pycache__/
+*.pyc
+.git/
+tests/
+NOTES-for-yash.md

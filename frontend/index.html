@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plant Disease AI — Leaf Doctor</title>
+<style>
+:root{--ink:#0d2b1a;--muted:#4c6355;--green:#15803d;--green2:#22c55e;--red:#b3261e;--amber:#b45309;
+--glass:rgba(255,255,255,.62);--glass2:rgba(255,255,255,.78);--stroke:rgba(255,255,255,.75);
+--shadow:0 18px 45px rgba(13,60,35,.16);--radius:22px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,"Segoe UI",Roboto,"Noto Sans",sans-serif;color:var(--ink);min-height:100vh;overflow-x:hidden;background:#eaf6ee}
+/* ---- Aurora background ---- */
+.aurora{position:fixed;inset:0;z-index:-2;background:linear-gradient(160deg,#e8f7ec,#e3f2fd 55%,#fdf2e9)}
+.aurora i{position:absolute;border-radius:50%;filter:blur(70px);opacity:.75;animation:drift 18s ease-in-out infinite alternate}
+.aurora i:nth-child(1){width:55vw;height:55vw;left:-15vw;top:-20vw;background:#86efac}
+.aurora i:nth-child(2){width:45vw;height:45vw;right:-12vw;top:5vh;background:#7dd3fc;animation-delay:-6s}
+.aurora i:nth-child(3){width:40vw;height:40vw;left:25vw;bottom:-22vw;background:#fbcfe8;animation-delay:-12s}
+.aurora i:nth-child(4){width:26vw;height:26vw;right:18vw;bottom:8vh;background:#fde68a;opacity:.55;animation-delay:-3s}
+@keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(6vw,4vh) scale(1.15)}}
+@media(prefers-reduced-motion:reduce){.aurora i{animation:none}.skel::after{animation:none}}
+.wrap{max-width:1180px;margin:0 auto;padding:18px 16px 40px}
+/* ---- Glassmorphism cards ---- */
+.glass{background:var(--glass);-webkit-backdrop-filter:blur(16px) saturate(1.4);backdrop-filter:blur(16px) saturate(1.4);
+border:1px solid var(--stroke);border-radius:var(--radius);box-shadow:var(--shadow)}
+header.glass{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:14px 20px;position:sticky;top:12px;z-index:5}
+.logo{font-weight:800;font-size:20px}.logo span{background:linear-gradient(90deg,#15803d,#0ea5e9,#db2777);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pill{display:inline-block;padding:5px 13px;border-radius:999px;background:rgba(21,128,61,.13);color:var(--green);font-weight:700;font-size:13px}
+.hero{text-align:center;padding:34px 10px 8px}
+.hero h1{margin:0;font-size:clamp(30px,5.4vw,52px);line-height:1.08;letter-spacing:-.5px}
+.hero h1 .grad{background:linear-gradient(90deg,#16a34a,#0284c7,#db2777);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--muted);font-size:clamp(15px,2.4vw,18px);margin:12px auto 0;max-width:680px}
+/* ---- Bento grid ---- */
+.bento{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:20px}
+.bento.inner{grid-template-columns:repeat(2,1fr);gap:12px}
+.bento.inner .card{padding:16px}
+.card{padding:20px}.span2{grid-column:span 2}.span4{grid-column:span 4}
+@media(max-width:900px){.bento{grid-template-columns:repeat(2,1fr)}.span2,.span4{grid-column:span 2}}
+@media(max-width:560px){.bento{grid-template-columns:1fr}.span2,.span4{grid-column:span 1}
+header.glass{position:static}.stat b{font-size:24px}}
+.stat{text-align:center;padding:16px 8px}.stat b{display:block;font-size:30px;color:var(--green)}
+.stat span{color:var(--muted);font-size:13px;font-weight:600}
+h2{margin:0 0 6px;font-size:20px}h3{margin:0 0 8px;font-size:15px;color:var(--green)}
+.muted{color:var(--muted);font-size:14px;line-height:1.55}
+#drop{border:2px dashed rgba(21,128,61,.45);border-radius:18px;padding:36px 16px;text-align:center;cursor:pointer;
+background:rgba(255,255,255,.45);transition:.2s;font-size:17px;font-weight:600}
+#drop:hover,#drop.over{background:rgba(220,252,231,.8);border-color:var(--green);transform:translateY(-2px)}
+#drop .big{font-size:44px;display:block;margin-bottom:8px}
+img.preview{width:100%;max-height:340px;object-fit:contain;border-radius:16px;margin-top:14px;background:rgba(255,255,255,.5)}
+button{width:100%;margin-top:14px;padding:15px;border:0;border-radius:999px;cursor:pointer;color:#fff;font-size:17px;font-weight:800;
+background:linear-gradient(90deg,#16a34a,#0ea5e9);box-shadow:0 10px 24px rgba(22,163,74,.35);transition:.2s}
+button:hover:not(:disabled){transform:translateY(-2px)}button:disabled{opacity:.45;cursor:not-allowed;box-shadow:none}
+.badge{display:inline-block;padding:4px 12px;border-radius:999px;font-size:13px;font-weight:800;background:#dcfce7;color:var(--green)}
+.badge.bad{background:#fee2e2;color:var(--red)}.badge.warn{background:#fef3c7;color:var(--amber)}
+.bar{height:12px;background:rgba(13,43,26,.1);border-radius:99px;overflow:hidden;margin:6px 0 12px}
+.bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#22c55e,#0ea5e9);transition:width .7s ease}
+.row{display:flex;justify-content:space-between;gap:12px;padding:6px 0;font-size:15px}
+.bigconf{font-size:46px;font-weight:900;color:var(--green);line-height:1}
+.med{background:var(--glass2);border:1px solid var(--stroke);border-radius:16px;padding:14px 16px;margin-top:12px}
+.med b.name{font-size:17px}.med .type{color:var(--muted);font-size:13px;font-weight:600}
+.dose{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+@media(max-width:560px){.dose{grid-template-columns:1fr}}
+.dose div{background:rgba(21,128,61,.09);border-radius:12px;padding:9px 12px;font-size:14px;line-height:1.45}
+.dose span{display:block;color:var(--muted);font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.4px}
+.alert{border-radius:16px;padding:14px 16px;margin-top:12px;font-size:15px;line-height:1.55}
+.alert.warn{background:rgba(254,243,199,.85);border:1px solid #fcd34d}
+.alert.bad{background:rgba(254,226,226,.85);border:1px solid #fca5a5}
+.alert.good{background:rgba(220,252,231,.85);border:1px solid #86efac}
+.disclaimer{font-size:13px;color:#7c2d12;background:rgba(255,237,213,.8);border:1px solid #fdba74;border-radius:14px;padding:12px 14px;line-height:1.55}
+/* ---- Skeleton loading ---- */
+.skel{position:relative;overflow:hidden;background:rgba(255,255,255,.55);border-radius:14px;min-height:18px}
+.skel::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 20%,rgba(255,255,255,.85) 50%,transparent 80%);
+animation:shimmer 1.2s infinite;transform:translateX(-100%)}
+@keyframes shimmer{to{transform:translateX(100%)}}
+.skel.h-lg{min-height:64px}.skel.h-md{min-height:38px}.skel.h-sm{min-height:16px;margin-top:10px}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:8px 6px;border-bottom:1px solid rgba(13,43,26,.09);text-align:left}
+footer{text-align:center;color:var(--muted);font-size:13px;margin-top:26px;line-height:1.6}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div class="wrap">
+  <header class="glass">
+    <div class="logo">🌿 Plant Disease <span>AI</span> — Leaf Doctor</div>
+    <span class="pill" id="coverage">63 plants · 269 classes</span>
+  </header>
+
+  <section class="hero">
+    <h1>Patta ki photo do,<br><span class="grad">bimari + dawai</span> pao</h1>
+    <p>Upload a clear leaf photo — AI disease pehchanega, confidence batayega,
+       aur dawai ki salah bhi dega (dose ke saath).</p>
+  </section>
+
+  <div class="bento">
+    <div class="glass stat"><b id="s-total">–</b><span>Total scans</span></div>
+    <div class="glass stat"><b id="s-healthy">–</b><span>Healthy ✅</span></div>
+    <div class="glass stat"><b id="s-diseased">–</b><span>Diseased</span></div>
+    <div class="glass stat"><b id="s-conf">–</b><span>Avg confidence</span></div>
+
+    <div class="glass card span2">
+      <h2>1. Leaf photo upload karo 📷</h2>
+      <p class="muted">Ek patta, close-up, saaf roshni — sabse sahi result milega.</p>
+      <div id="drop" role="button" tabindex="0" aria-label="Upload leaf photo">
+        <span class="big">🍃</span>Click karo ya photo yahan drag karo
+        <div class="muted">JPG / PNG / WEBP · 10 MB tak · phone camera bhi chalega</div>
+      </div>
+      <input type="file" id="file" accept="image/*" hidden>
+      <img id="preview" class="preview" hidden alt="Leaf preview">
+      <button id="go" disabled>🔍 Diagnose karo</button>
+      <p class="muted" id="status" role="status"></p>
+    </div>
+
+    <div class="glass card span2" id="result-card">
+      <h2>2. Result</h2>
+      <div id="placeholder">
+        <p class="muted">Photo upload karke <b>Diagnose</b> dabao — result yahan bento boxes mein aayega:
+        bimari, confidence, dawai, dose aur organic option.</p>
+        <div class="skel h-lg"></div><div class="skel h-sm"></div><div class="skel h-sm" style="width:65%"></div>
+      </div>
+      <div id="skeleton" hidden aria-label="Loading">
+        <p class="muted">⏳ AI patta dekh raha hai…</p>
+        <div class="skel h-lg"></div><div class="skel h-md" style="margin-top:12px"></div>
+        <div class="skel h-sm"></div><div class="skel h-sm" style="width:80%"></div>
+        <div class="skel h-lg" style="margin-top:12px"></div>
+      </div>
+      <div id="result" hidden></div>
+    </div>
+
+    <div class="glass card span4">
+      <h2>Recent scans</h2>
+      <div style="overflow-x:auto"><table>
+        <thead><tr><th>When</th><th>Plant</th><th>Result</th><th>Confidence</th></tr></thead>
+        <tbody id="history"><tr><td colspan="4" class="muted">Abhi koi scan nahi</td></tr></tbody>
+      </table></div>
+    </div>
+  </div>
+
+  <footer>Free &amp; open — CPU par chalta hai. Ye salah hai, pakki prescription nahi —
+  dawai se pehle packet ka label padho aur KVK / agriculture officer se confirm karo.<br>
+  API docs: <a href="/docs">/docs</a></footer>
+</div>
+<script>
+const $=id=>document.getElementById(id); let chosen=null;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const drop=$('drop'),file=$('file');
+drop.onclick=()=>file.click();
+drop.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();file.click();}};
+['dragover','dragleave','drop'].forEach(e=>drop.addEventListener(e,ev=>{ev.preventDefault();
+  drop.classList.toggle('over',e==='dragover');
+  if(e==='drop'&&ev.dataTransfer.files[0])pick(ev.dataTransfer.files[0]);}));
+file.onchange=()=>file.files[0]&&pick(file.files[0]);
+function pick(f){chosen=f;$('preview').src=URL.createObjectURL(f);$('preview').hidden=false;
+  $('go').disabled=false;$('status').textContent='📄 '+f.name;}
+$('go').onclick=async()=>{ if(!chosen)return;
+  $('go').disabled=true;$('status').textContent='Diagnosing…';
+  $('placeholder').hidden=true;$('result').hidden=true;$('skeleton').hidden=false;
+  const fd=new FormData(); fd.append('file',chosen);
+  try{ const r=await fetch('/api/predict',{method:'POST',body:fd}); const d=await r.json();
+    if(!r.ok)throw new Error(d.detail||'Prediction failed');
+    show(d); $('status').textContent='';
+  }catch(e){ $('skeleton').hidden=true;$('placeholder').hidden=false;
+    $('status').textContent='⚠️ '+e.message; }
+  $('go').disabled=false; refresh(); };
+
+function medCard(m){ return `<div class="med">
+  <b class="name">💊 ${esc(m.generic_name)}</b> <span class="type">${esc(m.type||'')}</span>
+  <div class="dose">
+    <div><span>Dose / litre paani</span>${esc(m.dosage_per_litre||'Label dekho')}</div>
+    <div><span>Dose / acre (approx)</span>${esc(m.dosage_per_acre_approx||'Label dekho')}</div>
+  </div>
+  ${m.timing_frequency?`<p class="muted" style="margin:10px 0 0">🕐 <b>Kab / kitni baar:</b> ${esc(m.timing_frequency)}</p>`:''}
+</div>`;}
+
+function show(d){ $('skeleton').hidden=true;$('placeholder').hidden=true;$('result').hidden=false;
+  const p=d.prediction, info=d.disease_info||{}, t=d.treatment;
+  const pct=(p.confidence*100).toFixed(1);
+  const noCure=t&&/no cure/i.test(t.category||'');
+  let badge,headline,alert='';
+  if(d.not_leaf){ badge='<span class="badge warn">Unknown — patta nahi lagta</span>';
+    headline='Ye leaf photo nahi lagti 🤔';
+    alert=`<div class="alert warn">⚠️ ${esc(d.message||'Saaf close-up leaf photo upload karo.')}</div>`;
+  } else if(d.low_confidence){ badge='<span class="badge warn">Low confidence — possible match</span>';
+    headline=esc(p.plant)+' — '+esc(p.disease)+' (possible)';
+    alert=`<div class="alert warn">⚠️ Confidence kam hai (${pct}%). Ye pakki pehchan nahi hai —
+      dawai se pehle top-3 dekho, ya saaf close-up photo dobara lo.</div>`;
+  } else if(p.healthy){ badge='<span class="badge">Healthy ✅ Swasth hai</span>';
+    headline=esc(p.plant)+' — Healthy';
+    alert='<div class="alert good">🎉 Koi bimari nahi mili. Dawai ki zaroorat nahi hai.</div>';
+  } else { badge='<span class="badge bad">Bimari mili</span>';
+    headline=esc(p.plant)+' — '+esc(p.disease);
+    if(noCure)alert='<div class="alert bad">🚫 Is bimari ka seedha ilaaj nahi hai — neeche wala step dhyaan se padho.</div>';
+  }
+  const top3=d.top_results.map(x=>`<div class="row"><span>${esc(x.plant)} — ${esc(x.disease)}</span>
+    <b>${(x.confidence*100).toFixed(1)}%</b></div>
+    <div class="bar"><i style="width:${Math.min(100,x.confidence*100)}%"></i></div>`).join('');
+  let treatmentHtml='';
+  if(t){
+    const meds=(t.medicine||[]).map(medCard).join('');
+    treatmentHtml=`<div class="glass card span2" style="margin-top:16px">
+      <h3>💊 Dawai / Treatment ${noCure?'(sirf keet rokne ke liye)':''}</h3>
+      ${t.immediate_action?`<p style="margin:4px 0;line-height:1.55"><b>Turant kya karo:</b> ${esc(t.immediate_action)}</p>`:''}
+      ${meds||'<p class="muted">Iske liye koi dawai suggest nahi ki gayi hai.</p>'}
+      ${t.organic_home_option?`<p style="margin:14px 0 0;line-height:1.55">🌱 <b>Organic / gharelu option:</b> ${esc(t.organic_home_option)}</p>`:''}
+      ${t.dosage_note?`<p class="muted">📌 ${esc(t.dosage_note)}</p>`:''}
+      <div class="disclaimer" style="margin-top:12px">⚠️ ${esc(t.safety_disclaimer||'Dawai se pehle packet ka label zaroor padho.')}</div>
+    </div>`;
+  }
+  $('result').innerHTML=`
+    ${badge}
+    <h2 style="margin:10px 0 4px;font-size:26px">${headline}</h2>
+    <div class="muted">Severity: ${esc(info.severity||'—')} · Cause: ${esc(info.cause||'—')}${t?' · Category: '+esc(t.category||''):''}</div>
+    ${alert}
+    <div class="bento inner" style="margin-top:16px">
+      <div class="glass card span2"><h3>Confidence</h3>
+        <div class="bigconf">${pct}%</div>
+        <div class="bar"><i style="width:${Math.min(100,p.confidence*100)}%"></i></div>
+        <span class="muted">${esc(d.confidence_tier)} confidence · inference ${d.inference_ms} ms · scan #${d.history_id}</span></div>
+      <div class="glass card span2"><h3>Top 3 matches</h3>${top3}</div>
+      ${info.symptoms?`<div class="glass card span2"><h3>🔎 Lakshan (Symptoms)</h3><p class="muted" style="margin:0">${esc(info.symptoms)}</p></div>`:''}
+      <div class="glass card span2"><h3>🛡️ Roktham (Prevention)</h3>
+        <p class="muted" style="margin:0">${esc((t&&t.prevention_extra)||info.prevention||'')}</p></div>
+    </div>
+    ${treatmentHtml}
+    ${d.gradcam_image?`<div class="glass card" style="margin-top:16px"><h3>👀 AI ne kahan dekha (Grad-CAM)</h3>
+      <img class="preview" src="${d.gradcam_image}" alt="Grad-CAM heatmap" style="margin-top:0">
+      <p class="muted">Laal/peela hissa = AI ne sabse zyada wahi dekha.</p></div>`:''}`;
+}
+async function refresh(){ try{
+  const s=await(await fetch('/api/stats')).json();
+  $('s-total').textContent=s.total_scans;$('s-healthy').textContent=s.healthy_scans;
+  $('s-diseased').textContent=s.diseased_scans;
+  $('s-conf').textContent=s.average_confidence?Math.round(s.average_confidence*100)+'%':'–';
+  const h=await(await fetch('/api/history?limit=10')).json();
+  if(h.length)$('history').innerHTML=h.map(r=>`<tr><td>${new Date(r.created_at).toLocaleString()}</td>
+    <td>${esc(r.plant)}</td><td>${r.unknown?'Unknown':esc(r.disease)}</td>
+    <td>${Math.round(r.confidence*100)}%</td></tr>`).join('');
+  const c=await(await fetch('/api/coverage')).json();
+  $('coverage').textContent=`${c.trained_species} plants · ${c.trained_classes} classes · dawai salah ke saath`;
+ }catch(e){/* stats are non-critical */} }
+refresh();
+</script>
+</body>
+</html>

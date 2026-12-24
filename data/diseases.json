@@ -1,0 +1,2692 @@
+{
+ "apple___apple_scab": {
+  "plant": "Apple",
+  "disease": "Apple scab",
+  "healthy": false,
+  "cause": "Fungus (Venturia inaequalis)",
+  "symptoms": "Olive-green to brown velvety spots on leaves, later cracked fruit",
+  "treatment": "Remove infected leaves; spray captan/mancozeb or myclobutanil at green-tip to petal-fall",
+  "prevention": "Prune for airflow, clear fallen leaves, resistant varieties",
+  "severity": "Moderate"
+ },
+ "apple___black_rot": {
+  "plant": "Apple",
+  "disease": "Black rot",
+  "healthy": false,
+  "cause": "Fungus",
+  "symptoms": "Brown leaf spots with purple margins; black mummified fruit",
+  "treatment": "Prune cankers/mummies; captan or thiophanate-methyl sprays",
+  "prevention": "Sanitation, remove dead wood, avoid overhead watering",
+  "severity": "High"
+ },
+ "apple___cedar_apple_rust": {
+  "plant": "Apple",
+  "disease": "Cedar apple rust",
+  "healthy": false,
+  "cause": "Fungus (needs juniper host)",
+  "symptoms": "Bright yellow-orange spots with red border on upper leaf",
+  "treatment": "Myclobutanil/propiconazole early season; remove nearby juniper galls",
+  "prevention": "Plant resistant varieties, distance from junipers",
+  "severity": "Moderate"
+ },
+ "apple___cedar_rust": {
+  "plant": "Apple",
+  "disease": "Cedar Rust",
+  "healthy": false,
+  "cause": "Fungus (rust)",
+  "symptoms": "Orange/brown powdery pustules on leaves",
+  "treatment": "Remove infected leaves; triazole or mancozeb fungicide as per label",
+  "prevention": "Resistant varieties, spacing, avoid wet leaves overnight",
+  "severity": "Moderate"
+ },
+ "apple___healthy": {
+  "plant": "Apple",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs detected",
+  "treatment": "No treatment needed. Keep regular watering and nutrition.",
+  "prevention": "Monitor weekly, balanced fertiliser, good airflow.",
+  "severity": "None"
+ },
+ "apple___mosaic_virus": {
+  "plant": "Apple",
+  "disease": "Mosaic Virus",
+  "healthy": false,
+  "cause": "Virus (often spread by whitefly/aphids)",
+  "symptoms": "Mosaic, yellowing, leaf curl or stunting",
+  "treatment": "Remove and destroy infected plants; control whitefly/aphids with neem oil or recommended insecticide",
+  "prevention": "Use virus-free seed/seedlings, insect nets, remove weeds",
+  "severity": "High"
+ },
+ "apple___rust": {
+  "plant": "Apple",
+  "disease": "Rust",
+  "healthy": false,
+  "cause": "Fungus (rust)",
+  "symptoms": "Orange/brown powdery pustules on leaves",
+  "treatment": "Remove infected leaves; triazole or mancozeb fungicide as per label",
+  "prevention": "Resistant varieties, spacing, avoid wet leaves overnight",
+  "severity": "Moderate"
+ },
+ "apple___scab": {
+  "plant": "Apple",
+  "disease": "Scab",
+  "healthy": false,
+  "cause": "Fungus/pest (see symptoms)",
+  "symptoms": "Leaf symptoms typical of scab",
+  "treatment": "Remove infected leaves; use a recommended fungicide/pesticide as per label; consult a local agriculture expert",
+  "prevention": "Sanitation, crop rotation, resistant varieties, airflow",
+  "severity": "Moderate"
+ },
+ "banana___black_streak_banana_black_sigatoka": {
+  "plant": "Banana",
+  "disease": "Black Streak Banana Black Sigatoka",
+  "healthy": false,
+  "cause": "Fungus/pest (see symptoms)",
+  "symptoms": "Leaf symptoms typical of black streak banana black sigatoka",
+  "treatment": "Remove infected leaves; use a recommended fungicide/pesticide as per label; consult a local agriculture expert",
+  "prevention": "Sanitation, crop rotation, resistant varieties, airflow",
+  "severity": "Moderate"
+ },
+ "banana___bunchy_top": {
+  "plant": "Banana",
+  "disease": "Bunchy Top",
+  "healthy": false,
+  "cause": "Fungus/pest (see symptoms)",
+  "symptoms": "Leaf symptoms typical of bunchy top",
+  "treatment": "Remove infected leaves; use a recommended fungicide/pesticide as per label; consult a local agriculture expert",
+  "prevention": "Sanitation, crop rotation, resistant varieties, airflow",
+  "severity": "Moderate"
+ },
+ "banana___healthy": {
+  "plant": "Banana",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs; leaf looks normal",
+  "treatment": "No treatment needed; keep regular watering and nutrition",
+  "prevention": "Clean tools, spacing for airflow, monitor weekly",
+  "severity": "None"
+ },
+ "banana___panama_disease": {
+  "plant": "Banana",
+  "disease": "Panama Disease",
+  "healthy": false,
+  "cause": "Disease (unspecified)",
+  "symptoms": "Spots/discolouration on leaf",
+  "treatment": "Remove infected leaves; broad-spectrum fungicide as per label; consult local expert",
+  "prevention": "Sanitation, rotation, airflow",
+  "severity": "Moderate"
+ },
+ "basil___downy_mildew": {
+  "plant": "Basil",
+  "disease": "Downy Mildew",
+  "healthy": false,
+  "cause": "Fungus (mildew)",
+  "symptoms": "White/grey powdery or downy growth on leaves",
+  "treatment": "Neem oil or sulfur for powdery mildew; metalaxyl/mancozeb for downy mildew as per label",
+  "prevention": "Airflow, morning watering, remove infected leaves",
+  "severity": "Moderate"
+ },
+ "basil___healthy": {
+  "plant": "Basil",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs; leaf looks normal",
+  "treatment": "No treatment needed; keep regular watering and nutrition",
+  "prevention": "Clean tools, spacing for airflow, monitor weekly",
+  "severity": "None"
+ },
+ "bay_leaf___disease": {
+  "plant": "Bay Leaf",
+  "disease": "Disease",
+  "healthy": false,
+  "cause": "Disease (unspecified)",
+  "symptoms": "Spots/discolouration on leaf",
+  "treatment": "Remove infected leaves; broad-spectrum fungicide as per label; consult local expert",
+  "prevention": "Sanitation, rotation, airflow",
+  "severity": "Moderate"
+ },
+ "bay_leaf___dry_leaf": {
+  "plant": "Bay Leaf",
+  "disease": "Dry Leaf",
+  "healthy": false,
+  "cause": "Water stress / senescence",
+  "symptoms": "Dry, papery, browning leaves",
+  "treatment": "Check watering and roots; prune dead leaves",
+  "prevention": "Mulch, steady watering",
+  "severity": "Low"
+ },
+ "bay_leaf___healthy": {
+  "plant": "Bay Leaf",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs; leaf looks normal",
+  "treatment": "No treatment needed; keep regular watering and nutrition",
+  "prevention": "Clean tools, spacing for airflow, monitor weekly",
+  "severity": "None"
+ },
+ "bean___halo_blight": {
+  "plant": "Bean",
+  "disease": "Halo Blight",
+  "healthy": false,
+  "cause": "Fungus/oomycete (blight)",
+  "symptoms": "Rapid browning, burnt-looking leaf areas",
+  "treatment": "Remove infected leaves; mancozeb/chlorothalonil, or metalaxyl for late blight, as per label",
+  "prevention": "Rotation, spacing, avoid overhead watering",
+  "severity": "High"
+ },
+ "bean___healthy": {
+  "plant": "Bean",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs; leaf looks normal",
+  "treatment": "No treatment needed; keep regular watering and nutrition",
+  "prevention": "Clean tools, spacing for airflow, monitor weekly",
+  "severity": "None"
+ },
+ "bean___mosaic_virus": {
+  "plant": "Bean",
+  "disease": "Mosaic Virus",
+  "healthy": false,
+  "cause": "Virus (often spread by whitefly/aphids)",
+  "symptoms": "Mosaic, yellowing, leaf curl or stunting",
+  "treatment": "Remove and destroy infected plants; control whitefly/aphids with neem oil or recommended insecticide",
+  "prevention": "Use virus-free seed/seedlings, insect nets, remove weeds",
+  "severity": "High"
+ },
+ "bean___rust": {
+  "plant": "Bean",
+  "disease": "Rust",
+  "healthy": false,
+  "cause": "Fungus (rust)",
+  "symptoms": "Orange/brown powdery pustules on leaves",
+  "treatment": "Remove infected leaves; triazole or mancozeb fungicide as per label",
+  "prevention": "Resistant varieties, spacing, avoid wet leaves overnight",
+  "severity": "Moderate"
+ },
+ "betel___bacterial_leaf_disease": {
+  "plant": "Betel",
+  "disease": "Bacterial Leaf Disease",
+  "healthy": false,
+  "cause": "Bacteria",
+  "symptoms": "Water-soaked spots, ooze, wilting or canker",
+  "treatment": "Remove infected leaves; copper-based bactericide as per label",
+  "prevention": "Avoid overhead watering, disinfect tools, crop rotation",
+  "severity": "High"
+ },
+ "betel___dried_leaf": {
+  "plant": "Betel",
+  "disease": "Dried Leaf",
+  "healthy": false,
+  "cause": "Water stress / senescence",
+  "symptoms": "Dry, papery, browning leaves",
+  "treatment": "Check watering and roots; prune dead leaves",
+  "prevention": "Mulch, steady watering",
+  "severity": "Low"
+ },
+ "betel___fungal_brown_spot_disease": {
+  "plant": "Betel",
+  "disease": "Fungal Brown Spot Disease",
+  "healthy": false,
+  "cause": "Fungus/bacteria (leaf spot)",
+  "symptoms": "Circular brown/black spots, sometimes with yellow halo",
+  "treatment": "Remove spotted leaves; mancozeb/copper spray as per label",
+  "prevention": "Mulch, spacing, water at base",
+  "severity": "Moderate"
+ },
+ "betel___healthy": {
+  "plant": "Betel",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs; leaf looks normal",
+  "treatment": "No treatment needed; keep regular watering and nutrition",
+  "prevention": "Clean tools, spacing for airflow, monitor weekly",
+  "severity": "None"
+ },
+ "blackgram___anthracnose": {
+  "plant": "Blackgram",
+  "disease": "Anthracnose",
+  "healthy": false,
+  "cause": "Fungus (Colletotrichum)",
+  "symptoms": "Dark sunken spots on leaf/fruit",
+  "treatment": "Prune infected parts; carbendazim/mancozeb as per label",
+  "prevention": "Sanitation, avoid fruit injury, resistant varieties",
+  "severity": "Moderate"
+ },
+ "blackgram___healthy": {
+  "plant": "Blackgram",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs; leaf looks normal",
+  "treatment": "No treatment needed; keep regular watering and nutrition",
+  "prevention": "Clean tools, spacing for airflow, monitor weekly",
+  "severity": "None"
+ },
+ "blackgram___leaf_crinckle": {
+  "plant": "Blackgram",
+  "disease": "Leaf Crinckle",
+  "healthy": false,
+  "cause": "Fungus/pest (see symptoms)",
+  "symptoms": "Leaf symptoms typical of leaf crinckle",
+  "treatment": "Remove infected leaves; use a recommended fungicide/pesticide as per label; consult a local agriculture expert",
+  "prevention": "Sanitation, crop rotation, resistant varieties, airflow",
+  "severity": "Moderate"
+ },
+ "blackgram___powdery_mildew": {
+  "plant": "Blackgram",
+  "disease": "Powdery Mildew",
+  "healthy": false,
+  "cause": "Fungus (mildew)",
+  "symptoms": "White/grey powdery or downy growth on leaves",
+  "treatment": "Neem oil or sulfur for powdery mildew; metalaxyl/mancozeb for downy mildew as per label",
+  "prevention": "Airflow, morning watering, remove infected leaves",
+  "severity": "Moderate"
+ },
+ "blackgram___yellow_mosaic": {
+  "plant": "Blackgram",
+  "disease": "Yellow Mosaic",
+  "healthy": false,
+  "cause": "Fungus/pest (see symptoms)",
+  "symptoms": "Leaf symptoms typical of yellow mosaic",
+  "treatment": "Remove infected leaves; use a recommended fungicide/pesticide as per label; consult a local agriculture expert",
+  "prevention": "Sanitation, crop rotation, resistant varieties, airflow",
+  "severity": "Moderate"
+ },
+ "blueberry___healthy": {
+  "plant": "Blueberry",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs detected",
+  "treatment": "No treatment needed. Keep regular watering and nutrition.",
+  "prevention": "Monitor weekly, balanced fertiliser, good airflow.",
+  "severity": "None"
+ },
+ "blueberry___rust": {
+  "plant": "Blueberry",
+  "disease": "Rust",
+  "healthy": false,
+  "cause": "Fungus (rust)",
+  "symptoms": "Orange/brown powdery pustules on leaves",
+  "treatment": "Remove infected leaves; triazole or mancozeb fungicide as per label",
+  "prevention": "Resistant varieties, spacing, avoid wet leaves overnight",
+  "severity": "Moderate"
+ },
+ "broccoli___downy_mildew": {
+  "plant": "Broccoli",
+  "disease": "Downy Mildew",
+  "healthy": false,
+  "cause": "Fungus (mildew)",
+  "symptoms": "White/grey powdery or downy growth on leaves",
+  "treatment": "Neem oil or sulfur for powdery mildew; metalaxyl/mancozeb for downy mildew as per label",
+  "prevention": "Airflow, morning watering, remove infected leaves",
+  "severity": "Moderate"
+ },
+ "broccoli___healthy": {
+  "plant": "Broccoli",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs; leaf looks normal",
+  "treatment": "No treatment needed; keep regular watering and nutrition",
+  "prevention": "Clean tools, spacing for airflow, monitor weekly",
+  "severity": "None"
+ },
+ "cabbage___alternaria_spot": {
+  "plant": "Cabbage",
+  "disease": "Alternaria Spot",
+  "healthy": false,
+  "cause": "Fungus/bacteria (leaf spot)",
+  "symptoms": "Circular brown/black spots, sometimes with yellow halo",
+  "treatment": "Remove spotted leaves; mancozeb/copper spray as per label",
+  "prevention": "Mulch, spacing, water at base",
+  "severity": "Moderate"
+ },
+ "cabbage___black_rot": {
+  "plant": "Cabbage",
+  "disease": "Black Rot",
+  "healthy": false,
+  "cause": "Fungus/bacteria (rot)",
+  "symptoms": "Soft, dark, decaying tissue",
+  "treatment": "Cut out rotten parts; fungicide/bactericide as per label; improve drainage",
+  "prevention": "Avoid wounds, sanitation, good drainage",
+  "severity": "High"
+ },
+ "cabbage___downy_mildew": {
+  "plant": "Cabbage",
+  "disease": "Downy Mildew",
+  "healthy": false,
+  "cause": "Fungus (mildew)",
+  "symptoms": "White/grey powdery or downy growth on leaves",
+  "treatment": "Neem oil or sulfur for powdery mildew; metalaxyl/mancozeb for downy mildew as per label",
+  "prevention": "Airflow, morning watering, remove infected leaves",
+  "severity": "Moderate"
+ },
+ "cabbage___healthy": {
+  "plant": "Cabbage",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs; leaf looks normal",
+  "treatment": "No treatment needed; keep regular watering and nutrition",
+  "prevention": "Clean tools, spacing for airflow, monitor weekly",
+  "severity": "None"
+ },
+ "carrot___cavity_spot": {
+  "plant": "Carrot",
+  "disease": "Cavity Spot",
+  "healthy": false,
+  "cause": "Fungus/bacteria (leaf spot)",
+  "symptoms": "Circular brown/black spots, sometimes with yellow halo",
+  "treatment": "Remove spotted leaves; mancozeb/copper spray as per label",
+  "prevention": "Mulch, spacing, water at base",
+  "severity": "Moderate"
+ },
+ "cassava___bacterial_blight": {
+  "plant": "Cassava",
+  "disease": "Bacterial Blight",
+  "healthy": false,
+  "cause": "Bacteria",
+  "symptoms": "Water-soaked spots, ooze, wilting or canker",
+  "treatment": "Remove infected leaves; copper-based bactericide as per label",
+  "prevention": "Avoid overhead watering, disinfect tools, crop rotation",
+  "severity": "High"
+ },
+ "cassava___brown_streak_disease": {
+  "plant": "Cassava",
+  "disease": "Brown Streak Disease",
+  "healthy": false,
+  "cause": "Disease (unspecified)",
+  "symptoms": "Spots/discolouration on leaf",
+  "treatment": "Remove infected leaves; broad-spectrum fungicide as per label; consult local expert",
+  "prevention": "Sanitation, rotation, airflow",
+  "severity": "Moderate"
+ },
+ "cassava___green_mottle": {
+  "plant": "Cassava",
+  "disease": "Green Mottle",
+  "healthy": false,
+  "cause": "Fungus/pest (see symptoms)",
+  "symptoms": "Leaf symptoms typical of green mottle",
+  "treatment": "Remove infected leaves; use a recommended fungicide/pesticide as per label; consult a local agriculture expert",
+  "prevention": "Sanitation, crop rotation, resistant varieties, airflow",
+  "severity": "Moderate"
+ },
+ "cassava___healthy": {
+  "plant": "Cassava",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs; leaf looks normal",
+  "treatment": "No treatment needed; keep regular watering and nutrition",
+  "prevention": "Clean tools, spacing for airflow, monitor weekly",
+  "severity": "None"
+ },
+ "cassava___mosaic_disease": {
+  "plant": "Cassava",
+  "disease": "Mosaic Disease",
+  "healthy": false,
+  "cause": "Disease (unspecified)",
+  "symptoms": "Spots/discolouration on leaf",
+  "treatment": "Remove infected leaves; broad-spectrum fungicide as per label; consult local expert",
+  "prevention": "Sanitation, rotation, airflow",
+  "severity": "Moderate"
+ },
+ "cauliflower___healthy": {
+  "plant": "Cauliflower",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs; leaf looks normal",
+  "treatment": "No treatment needed; keep regular watering and nutrition",
+  "prevention": "Clean tools, spacing for airflow, monitor weekly",
+  "severity": "None"
+ },
+ "celery___healthy": {
+  "plant": "Celery",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs; leaf looks normal",
+  "treatment": "No treatment needed; keep regular watering and nutrition",
+  "prevention": "Clean tools, spacing for airflow, monitor weekly",
+  "severity": "None"
+ },
+ "centella___dried": {
+  "plant": "Centella",
+  "disease": "Dried",
+  "healthy": false,
+  "cause": "Water stress / senescence",
+  "symptoms": "Dry, papery, browning leaves",
+  "treatment": "Check watering and roots; prune dead leaves",
+  "prevention": "Mulch, steady watering",
+  "severity": "Low"
+ },
+ "centella___healthy": {
+  "plant": "Centella",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs; leaf looks normal",
+  "treatment": "No treatment needed; keep regular watering and nutrition",
+  "prevention": "Clean tools, spacing for airflow, monitor weekly",
+  "severity": "None"
+ },
+ "centella___unhealthy": {
+  "plant": "Centella",
+  "disease": "Unhealthy",
+  "healthy": false,
+  "cause": "None",
+  "symptoms": "No disease signs; leaf looks normal",
+  "treatment": "No treatment needed; keep regular watering and nutrition",
+  "prevention": "Clean tools, spacing for airflow, monitor weekly",
+  "severity": "None"
+ },
+ "cherry___healthy": {
+  "plant": "Cherry",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs; leaf looks normal",
+  "treatment": "No treatment needed; keep regular watering and nutrition",
+  "prevention": "Clean tools, spacing for airflow, monitor weekly",
+  "severity": "None"
+ },
+ "cherry___powdery_mildew": {
+  "plant": "Cherry",
+  "disease": "Powdery Mildew",
+  "healthy": false,
+  "cause": "Fungus (mildew)",
+  "symptoms": "White/grey powdery or downy growth on leaves",
+  "treatment": "Neem oil or sulfur for powdery mildew; metalaxyl/mancozeb for downy mildew as per label",
+  "prevention": "Airflow, morning watering, remove infected leaves",
+  "severity": "Moderate"
+ },
+ "cherry___spot": {
+  "plant": "Cherry",
+  "disease": "Spot",
+  "healthy": false,
+  "cause": "Fungus/bacteria (leaf spot)",
+  "symptoms": "Circular brown/black spots, sometimes with yellow halo",
+  "treatment": "Remove spotted leaves; mancozeb/copper spray as per label",
+  "prevention": "Mulch, spacing, water at base",
+  "severity": "Moderate"
+ },
+ "coconut___bud_root_dropping": {
+  "plant": "Coconut",
+  "disease": "Bud Root Dropping",
+  "healthy": false,
+  "cause": "Fungus/pest (see symptoms)",
+  "symptoms": "Leaf symptoms typical of bud root dropping",
+  "treatment": "Remove infected leaves; use a recommended fungicide/pesticide as per label; consult a local agriculture expert",
+  "prevention": "Sanitation, crop rotation, resistant varieties, airflow",
+  "severity": "Moderate"
+ },
+ "coconut___bud_rot": {
+  "plant": "Coconut",
+  "disease": "Bud Rot",
+  "healthy": false,
+  "cause": "Fungus/bacteria (rot)",
+  "symptoms": "Soft, dark, decaying tissue",
+  "treatment": "Cut out rotten parts; fungicide/bactericide as per label; improve drainage",
+  "prevention": "Avoid wounds, sanitation, good drainage",
+  "severity": "High"
+ },
+ "coconut___gray_leaf_spot": {
+  "plant": "Coconut",
+  "disease": "Gray Leaf Spot",
+  "healthy": false,
+  "cause": "Fungus/bacteria (leaf spot)",
+  "symptoms": "Circular brown/black spots, sometimes with yellow halo",
+  "treatment": "Remove spotted leaves; mancozeb/copper spray as per label",
+  "prevention": "Mulch, spacing, water at base",
+  "severity": "Moderate"
+ },
+ "coconut___leaf_rot": {
+  "plant": "Coconut",
+  "disease": "Leaf Rot",
+  "healthy": false,
+  "cause": "Fungus/bacteria (rot)",
+  "symptoms": "Soft, dark, decaying tissue",
+  "treatment": "Cut out rotten parts; fungicide/bactericide as per label; improve drainage",
+  "prevention": "Avoid wounds, sanitation, good drainage",
+  "severity": "High"
+ },
+ "coconut___stem_bleeding": {
+  "plant": "Coconut",
+  "disease": "Stem Bleeding",
+  "healthy": false,
+  "cause": "Fungus/pest (see symptoms)",
+  "symptoms": "Leaf symptoms typical of stem bleeding",
+  "treatment": "Remove infected leaves; use a recommended fungicide/pesticide as per label; consult a local agriculture expert",
+  "prevention": "Sanitation, crop rotation, resistant varieties, airflow",
+  "severity": "Moderate"
+ },
+ "coffee___berry_blotch": {
+  "plant": "Coffee",
+  "disease": "Berry Blotch",
+  "healthy": false,
+  "cause": "Fungus/pest (see symptoms)",
+  "symptoms": "Leaf symptoms typical of berry blotch",
+  "treatment": "Remove infected leaves; use a recommended fungicide/pesticide as per label; consult a local agriculture expert",
+  "prevention": "Sanitation, crop rotation, resistant varieties, airflow",
+  "severity": "Moderate"
+ },
+ "coffee___healthy": {
+  "plant": "Coffee",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs; leaf looks normal",
+  "treatment": "No treatment needed; keep regular watering and nutrition",
+  "prevention": "Clean tools, spacing for airflow, monitor weekly",
+  "severity": "None"
+ },
+ "coffee___rust": {
+  "plant": "Coffee",
+  "disease": "Rust",
+  "healthy": false,
+  "cause": "Fungus (rust)",
+  "symptoms": "Orange/brown powdery pustules on leaves",
+  "treatment": "Remove infected leaves; triazole or mancozeb fungicide as per label",
+  "prevention": "Resistant varieties, spacing, avoid wet leaves overnight",
+  "severity": "Moderate"
+ },
+ "corn___cercospora_leaf_spot_gray_leaf_spot": {
+  "plant": "Corn",
+  "disease": "Cercospora Leaf Spot Gray Leaf Spot",
+  "healthy": false,
+  "cause": "Fungus/bacteria (leaf spot)",
+  "symptoms": "Circular brown/black spots, sometimes with yellow halo",
+  "treatment": "Remove spotted leaves; mancozeb/copper spray as per label",
+  "prevention": "Mulch, spacing, water at base",
+  "severity": "Moderate"
+ },
+ "corn___cercospora_spot_gray_spot": {
+  "plant": "Corn",
+  "disease": "Cercospora Spot Gray Spot",
+  "healthy": false,
+  "cause": "Fungus/bacteria (leaf spot)",
+  "symptoms": "Circular brown/black spots, sometimes with yellow halo",
+  "treatment": "Remove spotted leaves; mancozeb/copper spray as per label",
+  "prevention": "Mulch, spacing, water at base",
+  "severity": "Moderate"
+ },
+ "corn___common_rust": {
+  "plant": "Corn",
+  "disease": "Common Rust",
+  "healthy": false,
+  "cause": "Fungus (rust)",
+  "symptoms": "Orange/brown powdery pustules on leaves",
+  "treatment": "Remove infected leaves; triazole or mancozeb fungicide as per label",
+  "prevention": "Resistant varieties, spacing, avoid wet leaves overnight",
+  "severity": "Moderate"
+ },
+ "corn___healthy": {
+  "plant": "Corn",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs; leaf looks normal",
+  "treatment": "No treatment needed; keep regular watering and nutrition",
+  "prevention": "Clean tools, spacing for airflow, monitor weekly",
+  "severity": "None"
+ },
+ "corn___northern_blight": {
+  "plant": "Corn",
+  "disease": "Northern Blight",
+  "healthy": false,
+  "cause": "Fungus/oomycete (blight)",
+  "symptoms": "Rapid browning, burnt-looking leaf areas",
+  "treatment": "Remove infected leaves; mancozeb/chlorothalonil, or metalaxyl for late blight, as per label",
+  "prevention": "Rotation, spacing, avoid overhead watering",
+  "severity": "High"
+ },
+ "corn___northern_leaf_blight": {
+  "plant": "Corn",
+  "disease": "Northern Leaf Blight",
+  "healthy": false,
+  "cause": "Fungus/oomycete (blight)",
+  "symptoms": "Rapid browning, burnt-looking leaf areas",
+  "treatment": "Remove infected leaves; mancozeb/chlorothalonil, or metalaxyl for late blight, as per label",
+  "prevention": "Rotation, spacing, avoid overhead watering",
+  "severity": "High"
+ },
+ "cotton___alternaria_leaf": {
+  "plant": "Cotton",
+  "disease": "Alternaria Leaf",
+  "healthy": false,
+  "cause": "Fungus/pest (see symptoms)",
+  "symptoms": "Leaf symptoms typical of alternaria leaf",
+  "treatment": "Remove infected leaves; use a recommended fungicide/pesticide as per label; consult a local agriculture expert",
+  "prevention": "Sanitation, crop rotation, resistant varieties, airflow",
+  "severity": "Moderate"
+ },
+ "cotton___bacterial_blight": {
+  "plant": "Cotton",
+  "disease": "Bacterial Blight",
+  "healthy": false,
+  "cause": "Bacteria",
+  "symptoms": "Water-soaked spots, ooze, wilting or canker",
+  "treatment": "Remove infected leaves; copper-based bactericide as per label",
+  "prevention": "Avoid overhead watering, disinfect tools, crop rotation",
+  "severity": "High"
+ },
+ "cotton___fusarium_wilt": {
+  "plant": "Cotton",
+  "disease": "Fusarium Wilt",
+  "healthy": false,
+  "cause": "Fungus/bacteria in soil (wilt)",
+  "symptoms": "Whole plant droops despite watering",
+  "treatment": "Remove wilted plants with roots; soil drench with recommended bio-agent/fungicide",
+  "prevention": "Rotation, raised beds, resistant varieties, clean seedlings",
+  "severity": "High"
+ },
+ "cotton___healthy": {
+  "plant": "Cotton",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs; leaf looks normal",
+  "treatment": "No treatment needed; keep regular watering and nutrition",
+  "prevention": "Clean tools, spacing for airflow, monitor weekly",
+  "severity": "None"
+ },
+ "cotton___verticillium_wilt": {
+  "plant": "Cotton",
+  "disease": "Verticillium Wilt",
+  "healthy": false,
+  "cause": "Fungus/bacteria in soil (wilt)",
+  "symptoms": "Whole plant droops despite watering",
+  "treatment": "Remove wilted plants with roots; soil drench with recommended bio-agent/fungicide",
+  "prevention": "Rotation, raised beds, resistant varieties, clean seedlings",
+  "severity": "High"
+ },
+ "cowpea___bacterial_wilt": {
+  "plant": "Cowpea",
+  "disease": "Bacterial Wilt",
+  "healthy": false,
+  "cause": "Bacteria",
+  "symptoms": "Water-soaked spots, ooze, wilting or canker",
+  "treatment": "Remove infected leaves; copper-based bactericide as per label",
+  "prevention": "Avoid overhead watering, disinfect tools, crop rotation",
+  "severity": "High"
+ },
+ "cowpea___blight": {
+  "plant": "Cowpea",
+  "disease": "Blight",
+  "healthy": false,
+  "cause": "Fungus/oomycete (blight)",
+  "symptoms": "Rapid browning, burnt-looking leaf areas",
+  "treatment": "Remove infected leaves; mancozeb/chlorothalonil, or metalaxyl for late blight, as per label",
+  "prevention": "Rotation, spacing, avoid overhead watering",
+  "severity": "High"
+ },
+ "cowpea___healthy": {
+  "plant": "Cowpea",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs; leaf looks normal",
+  "treatment": "No treatment needed; keep regular watering and nutrition",
+  "prevention": "Clean tools, spacing for airflow, monitor weekly",
+  "severity": "None"
+ },
+ "cowpea___mosaic_virus": {
+  "plant": "Cowpea",
+  "disease": "Mosaic Virus",
+  "healthy": false,
+  "cause": "Virus (often spread by whitefly/aphids)",
+  "symptoms": "Mosaic, yellowing, leaf curl or stunting",
+  "treatment": "Remove and destroy infected plants; control whitefly/aphids with neem oil or recommended insecticide",
+  "prevention": "Use virus-free seed/seedlings, insect nets, remove weeds",
+  "severity": "High"
+ },
+ "cowpea___rust": {
+  "plant": "Cowpea",
+  "disease": "Rust",
+  "healthy": false,
+  "cause": "Fungus (rust)",
+  "symptoms": "Orange/brown powdery pustules on leaves",
+  "treatment": "Remove infected leaves; triazole or mancozeb fungicide as per label",
+  "prevention": "Resistant varieties, spacing, avoid wet leaves overnight",
+  "severity": "Moderate"
+ },
+ "cowpea___septoria_leaf_spot": {
+  "plant": "Cowpea",
+  "disease": "Septoria Leaf Spot",
+  "healthy": false,
+  "cause": "Fungus/bacteria (leaf spot)",
+  "symptoms": "Circular brown/black spots, sometimes with yellow halo",
+  "treatment": "Remove spotted leaves; mancozeb/copper spray as per label",
+  "prevention": "Mulch, spacing, water at base",
+  "severity": "Moderate"
+ },
+ "custard_apple___athracnose": {
+  "plant": "Custard Apple",
+  "disease": "Athracnose",
+  "healthy": false,
+  "cause": "Fungus/pest (see symptoms)",
+  "symptoms": "Leaf symptoms typical of athracnose",
+  "treatment": "Remove infected leaves; use a recommended fungicide/pesticide as per label; consult a local agriculture expert",
+  "prevention": "Sanitation, crop rotation, resistant varieties, airflow",
+  "severity": "Moderate"
+ },
+ "custard_apple___blank_canker": {
+  "plant": "Custard Apple",
+  "disease": "Blank Canker",
+  "healthy": false,
+  "cause": "Fungus/pest (see symptoms)",
+  "symptoms": "Leaf symptoms typical of blank canker",
+  "treatment": "Remove infected leaves; use a recommended fungicide/pesticide as per label; consult a local agriculture expert",
+  "prevention": "Sanitation, crop rotation, resistant varieties, airflow",
+  "severity": "Moderate"
+ },
+ "custard_apple___diplodia_rot": {
+  "plant": "Custard Apple",
+  "disease": "Diplodia Rot",
+  "healthy": false,
+  "cause": "Fungus/bacteria (rot)",
+  "symptoms": "Soft, dark, decaying tissue",
+  "treatment": "Cut out rotten parts; fungicide/bactericide as per label; improve drainage",
+  "prevention": "Avoid wounds, sanitation, good drainage",
+  "severity": "High"
+ },
+ "custard_apple___leaf_spot_on_fruit": {
+  "plant": "Custard Apple",
+  "disease": "Leaf Spot On Fruit",
+  "healthy": false,
+  "cause": "Fungus/bacteria (leaf spot)",
+  "symptoms": "Circular brown/black spots, sometimes with yellow halo",
+  "treatment": "Remove spotted leaves; mancozeb/copper spray as per label",
+  "prevention": "Mulch, spacing, water at base",
+  "severity": "Moderate"
+ },
+ "custard_apple___leaf_spot_on_leaves": {
+  "plant": "Custard Apple",
+  "disease": "Leaf Spot On Leaves",
+  "healthy": false,
+  "cause": "Fungus/bacteria (leaf spot)",
+  "symptoms": "Circular brown/black spots, sometimes with yellow halo",
+  "treatment": "Remove spotted leaves; mancozeb/copper spray as per label",
+  "prevention": "Mulch, spacing, water at base",
+  "severity": "Moderate"
+ },
+ "custard_apple___mealy_bug": {
+  "plant": "Custard Apple",
+  "disease": "Mealy Bug",
+  "healthy": false,
+  "cause": "Fungus/pest (see symptoms)",
+  "symptoms": "Leaf symptoms typical of mealy bug",
+  "treatment": "Remove infected leaves; use a recommended fungicide/pesticide as per label; consult a local agriculture expert",
+  "prevention": "Sanitation, crop rotation, resistant varieties, airflow",
+  "severity": "Moderate"
+ },
+ "date_palm___fusarium_wilt": {
+  "plant": "Date Palm",
+  "disease": "Fusarium Wilt",
+  "healthy": false,
+  "cause": "Fungus/bacteria in soil (wilt)",
+  "symptoms": "Whole plant droops despite watering",
+  "treatment": "Remove wilted plants with roots; soil drench with recommended bio-agent/fungicide",
+  "prevention": "Rotation, raised beds, resistant varieties, clean seedlings",
+  "severity": "High"
+ },
+ "date_palm___healthy": {
+  "plant": "Date Palm",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs; leaf looks normal",
+  "treatment": "No treatment needed; keep regular watering and nutrition",
+  "prevention": "Clean tools, spacing for airflow, monitor weekly",
+  "severity": "None"
+ },
+ "date_palm___magnesium_deficiency": {
+  "plant": "Date Palm",
+  "disease": "Magnesium Deficiency",
+  "healthy": false,
+  "cause": "Nutrient deficiency",
+  "symptoms": "Yellowing patterns between veins or leaf edges",
+  "treatment": "Soil test; apply the deficient nutrient (e.g. Mg/K/Mn) as recommended",
+  "prevention": "Balanced fertiliser, correct soil pH",
+  "severity": "Low"
+ },
+ "date_palm___manganese_deficiency": {
+  "plant": "Date Palm",
+  "disease": "Manganese Deficiency",
+  "healthy": false,
+  "cause": "Nutrient deficiency",
+  "symptoms": "Yellowing patterns between veins or leaf edges",
+  "treatment": "Soil test; apply the deficient nutrient (e.g. Mg/K/Mn) as recommended",
+  "prevention": "Balanced fertiliser, correct soil pH",
+  "severity": "Low"
+ },
+ "date_palm___parlatoria_blanchardi": {
+  "plant": "Date Palm",
+  "disease": "Parlatoria Blanchardi",
+  "healthy": false,
+  "cause": "Fungus/pest (see symptoms)",
+  "symptoms": "Leaf symptoms typical of parlatoria blanchardi",
+  "treatment": "Remove infected leaves; use a recommended fungicide/pesticide as per label; consult a local agriculture expert",
+  "prevention": "Sanitation, crop rotation, resistant varieties, airflow",
+  "severity": "Moderate"
+ },
+ "date_palm___potassium_deficiency": {
+  "plant": "Date Palm",
+  "disease": "Potassium Deficiency",
+  "healthy": false,
+  "cause": "Nutrient deficiency",
+  "symptoms": "Yellowing patterns between veins or leaf edges",
+  "treatment": "Soil test; apply the deficient nutrient (e.g. Mg/K/Mn) as recommended",
+  "prevention": "Balanced fertiliser, correct soil pH",
+  "severity": "Low"
+ },
+ "date_palm___rachis_blight": {
+  "plant": "Date Palm",
+  "disease": "Rachis Blight",
+  "healthy": false,
+  "cause": "Fungus/oomycete (blight)",
+  "symptoms": "Rapid browning, burnt-looking leaf areas",
+  "treatment": "Remove infected leaves; mancozeb/chlorothalonil, or metalaxyl for late blight, as per label",
+  "prevention": "Rotation, spacing, avoid overhead watering",
+  "severity": "High"
+ },
+ "durian___anthracnose_disease": {
+  "plant": "Durian",
+  "disease": "Anthracnose Disease",
+  "healthy": false,
+  "cause": "Fungus (Colletotrichum)",
+  "symptoms": "Dark sunken spots on leaf/fruit",
+  "treatment": "Prune infected parts; carbendazim/mancozeb as per label",
+  "prevention": "Sanitation, avoid fruit injury, resistant varieties",
+  "severity": "Moderate"
+ },
+ "durian___canker_disease": {
+  "plant": "Durian",
+  "disease": "Canker Disease",
+  "healthy": false,
+  "cause": "Disease (unspecified)",
+  "symptoms": "Spots/discolouration on leaf",
+  "treatment": "Remove infected leaves; broad-spectrum fungicide as per label; consult local expert",
+  "prevention": "Sanitation, rotation, airflow",
+  "severity": "Moderate"
+ },
+ "durian___fruit_rot": {
+  "plant": "Durian",
+  "disease": "Fruit Rot",
+  "healthy": false,
+  "cause": "Fungus/bacteria (rot)",
+  "symptoms": "Soft, dark, decaying tissue",
+  "treatment": "Cut out rotten parts; fungicide/bactericide as per label; improve drainage",
+  "prevention": "Avoid wounds, sanitation, good drainage",
+  "severity": "High"
+ },
+ "durian___mealybug_infestation": {
+  "plant": "Durian",
+  "disease": "Mealybug Infestation",
+  "healthy": false,
+  "cause": "Mealybug (pest)",
+  "symptoms": "White cottony clusters on leaf/stem",
+  "treatment": "Wipe with alcohol/neem oil; recommended insecticide if severe",
+  "prevention": "Isolate infected plants, clean pots/tools",
+  "severity": "Moderate"
+ },
+ "durian___pink_disease": {
+  "plant": "Durian",
+  "disease": "Pink Disease",
+  "healthy": false,
+  "cause": "Disease (unspecified)",
+  "symptoms": "Spots/discolouration on leaf",
+  "treatment": "Remove infected leaves; broad-spectrum fungicide as per label; consult local expert",
+  "prevention": "Sanitation, rotation, airflow",
+  "severity": "Moderate"
+ },
+ "durian___sooty_mold": {
+  "plant": "Durian",
+  "disease": "Sooty Mold",
+  "healthy": false,
+  "cause": "Fungus/pest (see symptoms)",
+  "symptoms": "Leaf symptoms typical of sooty mold",
+  "treatment": "Remove infected leaves; use a recommended fungicide/pesticide as per label; consult a local agriculture expert",
+  "prevention": "Sanitation, crop rotation, resistant varieties, airflow",
+  "severity": "Moderate"
+ },
+ "durian___stem_blight": {
+  "plant": "Durian",
+  "disease": "Stem Blight",
+  "healthy": false,
+  "cause": "Fungus/oomycete (blight)",
+  "symptoms": "Rapid browning, burnt-looking leaf areas",
+  "treatment": "Remove infected leaves; mancozeb/chlorothalonil, or metalaxyl for late blight, as per label",
+  "prevention": "Rotation, spacing, avoid overhead watering",
+  "severity": "High"
+ },
+ "durian___stem_cracking_gummosis": {
+  "plant": "Durian",
+  "disease": "Stem Cracking Gummosis",
+  "healthy": false,
+  "cause": "Fungus/pest (see symptoms)",
+  "symptoms": "Leaf symptoms typical of stem cracking gummosis",
+  "treatment": "Remove infected leaves; use a recommended fungicide/pesticide as per label; consult a local agriculture expert",
+  "prevention": "Sanitation, crop rotation, resistant varieties, airflow",
+  "severity": "Moderate"
+ },
+ "durian___thrips_disease": {
+  "plant": "Durian",
+  "disease": "Thrips Disease",
+  "healthy": false,
+  "cause": "Disease (unspecified)",
+  "symptoms": "Spots/discolouration on leaf",
+  "treatment": "Remove infected leaves; broad-spectrum fungicide as per label; consult local expert",
+  "prevention": "Sanitation, rotation, airflow",
+  "severity": "Moderate"
+ },
+ "durian___yellow_leaf": {
+  "plant": "Durian",
+  "disease": "Yellow Leaf",
+  "healthy": false,
+  "cause": "Fungus/pest (see symptoms)",
+  "symptoms": "Leaf symptoms typical of yellow leaf",
+  "treatment": "Remove infected leaves; use a recommended fungicide/pesticide as per label; consult a local agriculture expert",
+  "prevention": "Sanitation, crop rotation, resistant varieties, airflow",
+  "severity": "Moderate"
+ },
+ "grape___black_rot": {
+  "plant": "Grape",
+  "disease": "Black rot",
+  "healthy": false,
+  "cause": "Fungus",
+  "symptoms": "Brown leaf spots with purple margins; black mummified fruit",
+  "treatment": "Prune cankers/mummies; captan or thiophanate-methyl sprays",
+  "prevention": "Sanitation, remove dead wood, avoid overhead watering",
+  "severity": "High"
+ },
+ "grape___esca_black_measles": {
+  "plant": "Grape",
+  "disease": "Esca (Black Measles)",
+  "healthy": false,
+  "cause": "Fungal trunk disease complex",
+  "symptoms": "Tiger-stripe interveinal chlorosis, black fruit spots",
+  "treatment": "No cure; remove infected wood, retrain shoots, protect pruning wounds",
+  "prevention": "Clean pruning, avoid large wounds, certified plants",
+  "severity": "High"
+ },
+ "grape___healthy": {
+  "plant": "Grape",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs detected",
+  "treatment": "No treatment needed. Keep regular watering and nutrition.",
+  "prevention": "Monitor weekly, balanced fertiliser, good airflow.",
+  "severity": "None"
+ },
+ "grape___leaf_blight_isariopsis_leaf_spot": {
+  "plant": "Grape",
+  "disease": "Leaf blight (Isariopsis Leaf Spot)",
+  "healthy": false,
+  "cause": "Fungus",
+  "symptoms": "Brown spots with dark margins, leaf drying",
+  "treatment": "Mancozeb/copper sprays, remove infected leaves",
+  "prevention": "Sanitation, spacing, drainage",
+  "severity": "Moderate"
+ },
+ "groundnut___alternaria_leaf_spot": {
+  "plant": "Groundnut",
+  "disease": "Alternaria Leaf Spot",
+  "healthy": false,
+  "cause": "Fungus/bacteria (leaf spot)",
+  "symptoms": "Circular brown/black spots, sometimes with yellow halo",
+  "treatment": "Remove spotted leaves; mancozeb/copper spray as per label",
+  "prevention": "Mulch, spacing, water at base",
+  "severity": "Moderate"
+ },
+ "groundnut___healthy": {
+  "plant": "Groundnut",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs; leaf looks normal",
+  "treatment": "No treatment needed; keep regular watering and nutrition",
+  "prevention": "Clean tools, spacing for airflow, monitor weekly",
+  "severity": "None"
+ },
+ "groundnut___leaf_spot": {
+  "plant": "Groundnut",
+  "disease": "Leaf Spot",
+  "healthy": false,
+  "cause": "Fungus/bacteria (leaf spot)",
+  "symptoms": "Circular brown/black spots, sometimes with yellow halo",
+  "treatment": "Remove spotted leaves; mancozeb/copper spray as per label",
+  "prevention": "Mulch, spacing, water at base",
+  "severity": "Moderate"
+ },
+ "groundnut___rosette": {
+  "plant": "Groundnut",
+  "disease": "Rosette",
+  "healthy": false,
+  "cause": "Fungus/pest (see symptoms)",
+  "symptoms": "Leaf symptoms typical of rosette",
+  "treatment": "Remove infected leaves; use a recommended fungicide/pesticide as per label; consult a local agriculture expert",
+  "prevention": "Sanitation, crop rotation, resistant varieties, airflow",
+  "severity": "Moderate"
+ },
+ "groundnut___rust": {
+  "plant": "Groundnut",
+  "disease": "Rust",
+  "healthy": false,
+  "cause": "Fungus (rust)",
+  "symptoms": "Orange/brown powdery pustules on leaves",
+  "treatment": "Remove infected leaves; triazole or mancozeb fungicide as per label",
+  "prevention": "Resistant varieties, spacing, avoid wet leaves overnight",
+  "severity": "Moderate"
+ },
+ "java_plum___bacterial_spot": {
+  "plant": "Java Plum",
+  "disease": "Bacterial Spot",
+  "healthy": false,
+  "cause": "Bacteria",
+  "symptoms": "Water-soaked spots, ooze, wilting or canker",
+  "treatment": "Remove infected leaves; copper-based bactericide as per label",
+  "prevention": "Avoid overhead watering, disinfect tools, crop rotation",
+  "severity": "High"
+ },
+ "java_plum___brown_blight": {
+  "plant": "Java Plum",
+  "disease": "Brown Blight",
+  "healthy": false,
+  "cause": "Fungus/oomycete (blight)",
+  "symptoms": "Rapid browning, burnt-looking leaf areas",
+  "treatment": "Remove infected leaves; mancozeb/chlorothalonil, or metalaxyl for late blight, as per label",
+  "prevention": "Rotation, spacing, avoid overhead watering",
+  "severity": "High"
+ },
+ "java_plum___dry": {
+  "plant": "Java Plum",
+  "disease": "Dry",
+  "healthy": false,
+  "cause": "Water stress / senescence",
+  "symptoms": "Dry, papery, browning leaves",
+  "treatment": "Check watering and roots; prune dead leaves",
+  "prevention": "Mulch, steady watering",
+  "severity": "Low"
+ },
+ "java_plum___healthy": {
+  "plant": "Java Plum",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs; leaf looks normal",
+  "treatment": "No treatment needed; keep regular watering and nutrition",
+  "prevention": "Clean tools, spacing for airflow, monitor weekly",
+  "severity": "None"
+ },
+ "java_plum___powdery_mildew": {
+  "plant": "Java Plum",
+  "disease": "Powdery Mildew",
+  "healthy": false,
+  "cause": "Fungus (mildew)",
+  "symptoms": "White/grey powdery or downy growth on leaves",
+  "treatment": "Neem oil or sulfur for powdery mildew; metalaxyl/mancozeb for downy mildew as per label",
+  "prevention": "Airflow, morning watering, remove infected leaves",
+  "severity": "Moderate"
+ },
+ "java_plum___sooty_mold": {
+  "plant": "Java Plum",
+  "disease": "Sooty Mold",
+  "healthy": false,
+  "cause": "Fungus/pest (see symptoms)",
+  "symptoms": "Leaf symptoms typical of sooty mold",
+  "treatment": "Remove infected leaves; use a recommended fungicide/pesticide as per label; consult a local agriculture expert",
+  "prevention": "Sanitation, crop rotation, resistant varieties, airflow",
+  "severity": "Moderate"
+ },
+ "jute___dieback": {
+  "plant": "Jute",
+  "disease": "Dieback",
+  "healthy": false,
+  "cause": "Fungus/pest (see symptoms)",
+  "symptoms": "Leaf symptoms typical of dieback",
+  "treatment": "Remove infected leaves; use a recommended fungicide/pesticide as per label; consult a local agriculture expert",
+  "prevention": "Sanitation, crop rotation, resistant varieties, airflow",
+  "severity": "Moderate"
+ },
+ "jute___healthy": {
+  "plant": "Jute",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs; leaf looks normal",
+  "treatment": "No treatment needed; keep regular watering and nutrition",
+  "prevention": "Clean tools, spacing for airflow, monitor weekly",
+  "severity": "None"
+ },
+ "jute___holed": {
+  "plant": "Jute",
+  "disease": "Holed",
+  "healthy": false,
+  "cause": "Fungus/pest (see symptoms)",
+  "symptoms": "Leaf symptoms typical of holed",
+  "treatment": "Remove infected leaves; use a recommended fungicide/pesticide as per label; consult a local agriculture expert",
+  "prevention": "Sanitation, crop rotation, resistant varieties, airflow",
+  "severity": "Moderate"
+ },
+ "jute___mosaic": {
+  "plant": "Jute",
+  "disease": "Mosaic",
+  "healthy": false,
+  "cause": "Fungus/pest (see symptoms)",
+  "symptoms": "Leaf symptoms typical of mosaic",
+  "treatment": "Remove infected leaves; use a recommended fungicide/pesticide as per label; consult a local agriculture expert",
+  "prevention": "Sanitation, crop rotation, resistant varieties, airflow",
+  "severity": "Moderate"
+ },
+ "jute___stem_soft_rot": {
+  "plant": "Jute",
+  "disease": "Stem Soft Rot",
+  "healthy": false,
+  "cause": "Fungus/bacteria (rot)",
+  "symptoms": "Soft, dark, decaying tissue",
+  "treatment": "Cut out rotten parts; fungicide/bactericide as per label; improve drainage",
+  "prevention": "Avoid wounds, sanitation, good drainage",
+  "severity": "High"
+ },
+ "lemongrass___dried": {
+  "plant": "Lemongrass",
+  "disease": "Dried",
+  "healthy": false,
+  "cause": "Water stress / senescence",
+  "symptoms": "Dry, papery, browning leaves",
+  "treatment": "Check watering and roots; prune dead leaves",
+  "prevention": "Mulch, steady watering",
+  "severity": "Low"
+ },
+ "lemongrass___healthy": {
+  "plant": "Lemongrass",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs; leaf looks normal",
+  "treatment": "No treatment needed; keep regular watering and nutrition",
+  "prevention": "Clean tools, spacing for airflow, monitor weekly",
+  "severity": "None"
+ },
+ "lemongrass___unhealthy": {
+  "plant": "Lemongrass",
+  "disease": "Unhealthy",
+  "healthy": false,
+  "cause": "None",
+  "symptoms": "No disease signs; leaf looks normal",
+  "treatment": "No treatment needed; keep regular watering and nutrition",
+  "prevention": "Clean tools, spacing for airflow, monitor weekly",
+  "severity": "None"
+ },
+ "lentil___ascochyta_blight": {
+  "plant": "Lentil",
+  "disease": "Ascochyta Blight",
+  "healthy": false,
+  "cause": "Fungus/oomycete (blight)",
+  "symptoms": "Rapid browning, burnt-looking leaf areas",
+  "treatment": "Remove infected leaves; mancozeb/chlorothalonil, or metalaxyl for late blight, as per label",
+  "prevention": "Rotation, spacing, avoid overhead watering",
+  "severity": "High"
+ },
+ "lentil___healthy": {
+  "plant": "Lentil",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs; leaf looks normal",
+  "treatment": "No treatment needed; keep regular watering and nutrition",
+  "prevention": "Clean tools, spacing for airflow, monitor weekly",
+  "severity": "None"
+ },
+ "lentil___lentil_rust": {
+  "plant": "Lentil",
+  "disease": "Lentil Rust",
+  "healthy": false,
+  "cause": "Fungus (rust)",
+  "symptoms": "Orange/brown powdery pustules on leaves",
+  "treatment": "Remove infected leaves; triazole or mancozeb fungicide as per label",
+  "prevention": "Resistant varieties, spacing, avoid wet leaves overnight",
+  "severity": "Moderate"
+ },
+ "lentil___powdery_mildew": {
+  "plant": "Lentil",
+  "disease": "Powdery Mildew",
+  "healthy": false,
+  "cause": "Fungus (mildew)",
+  "symptoms": "White/grey powdery or downy growth on leaves",
+  "treatment": "Neem oil or sulfur for powdery mildew; metalaxyl/mancozeb for downy mildew as per label",
+  "prevention": "Airflow, morning watering, remove infected leaves",
+  "severity": "Moderate"
+ },
+ "mango___anthracnose": {
+  "plant": "Mango",
+  "disease": "Anthracnose",
+  "healthy": false,
+  "cause": "Fungus (Colletotrichum)",
+  "symptoms": "Dark sunken spots on leaf/fruit",
+  "treatment": "Prune infected parts; carbendazim/mancozeb as per label",
+  "prevention": "Sanitation, avoid fruit injury, resistant varieties",
+  "severity": "Moderate"
+ },
+ "mango___bacterial_canker": {
+  "plant": "Mango",
+  "disease": "Bacterial Canker",
+  "healthy": false,
+  "cause": "Bacteria",
+  "symptoms": "Water-soaked spots, ooze, wilting or canker",
+  "treatment": "Remove infected leaves; copper-based bactericide as per label",
+  "prevention": "Avoid overhead watering, disinfect tools, crop rotation",
+  "severity": "High"
+ },
+ "mango___cutting_weevil": {
+  "plant": "Mango",
+  "disease": "Cutting Weevil",
+  "healthy": false,
+  "cause": "Fungus/pest (see symptoms)",
+  "symptoms": "Leaf symptoms typical of cutting weevil",
+  "treatment": "Remove infected leaves; use a recommended fungicide/pesticide as per label; consult a local agriculture expert",
+  "prevention": "Sanitation, crop rotation, resistant varieties, airflow",
+  "severity": "Moderate"
+ },
+ "mango___die_back": {
+  "plant": "Mango",
+  "disease": "Die Back",
+  "healthy": false,
+  "cause": "Fungus/pest (see symptoms)",
+  "symptoms": "Leaf symptoms typical of die back",
+  "treatment": "Remove infected leaves; use a recommended fungicide/pesticide as per label; consult a local agriculture expert",
+  "prevention": "Sanitation, crop rotation, resistant varieties, airflow",
+  "severity": "Moderate"
+ },
+ "mango___gall_midge": {
+  "plant": "Mango",
+  "disease": "Gall Midge",
+  "healthy": false,
+  "cause": "Fungus/pest (see symptoms)",
+  "symptoms": "Leaf symptoms typical of gall midge",
+  "treatment": "Remove infected leaves; use a recommended fungicide/pesticide as per label; consult a local agriculture expert",
+  "prevention": "Sanitation, crop rotation, resistant varieties, airflow",
+  "severity": "Moderate"
+ },
+ "mango___healthy": {
+  "plant": "Mango",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs; leaf looks normal",
+  "treatment": "No treatment needed; keep regular watering and nutrition",
+  "prevention": "Clean tools, spacing for airflow, monitor weekly",
+  "severity": "None"
+ },
+ "mango___powdery_mildew": {
+  "plant": "Mango",
+  "disease": "Powdery Mildew",
+  "healthy": false,
+  "cause": "Fungus (mildew)",
+  "symptoms": "White/grey powdery or downy growth on leaves",
+  "treatment": "Neem oil or sulfur for powdery mildew; metalaxyl/mancozeb for downy mildew as per label",
+  "prevention": "Airflow, morning watering, remove infected leaves",
+  "severity": "Moderate"
+ },
+ "mango___sooty_mold": {
+  "plant": "Mango",
+  "disease": "Sooty Mold",
+  "healthy": false,
+  "cause": "Fungus/pest (see symptoms)",
+  "symptoms": "Leaf symptoms typical of sooty mold",
+  "treatment": "Remove infected leaves; use a recommended fungicide/pesticide as per label; consult a local agriculture expert",
+  "prevention": "Sanitation, crop rotation, resistant varieties, airflow",
+  "severity": "Moderate"
+ },
+ "money_plant___bacterial_wilt_disease": {
+  "plant": "Money Plant",
+  "disease": "Bacterial Wilt Disease",
+  "healthy": false,
+  "cause": "Bacteria",
+  "symptoms": "Water-soaked spots, ooze, wilting or canker",
+  "treatment": "Remove infected leaves; copper-based bactericide as per label",
+  "prevention": "Avoid overhead watering, disinfect tools, crop rotation",
+  "severity": "High"
+ },
+ "money_plant___healthy": {
+  "plant": "Money Plant",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs; leaf looks normal",
+  "treatment": "No treatment needed; keep regular watering and nutrition",
+  "prevention": "Clean tools, spacing for airflow, monitor weekly",
+  "severity": "None"
+ },
+ "money_plant___manganese_toxicity": {
+  "plant": "Money Plant",
+  "disease": "Manganese Toxicity",
+  "healthy": false,
+  "cause": "Fungus/pest (see symptoms)",
+  "symptoms": "Leaf symptoms typical of manganese toxicity",
+  "treatment": "Remove infected leaves; use a recommended fungicide/pesticide as per label; consult a local agriculture expert",
+  "prevention": "Sanitation, crop rotation, resistant varieties, airflow",
+  "severity": "Moderate"
+ },
+ "orange___citrus_canker": {
+  "plant": "Orange",
+  "disease": "Citrus Canker",
+  "healthy": false,
+  "cause": "Fungus/pest (see symptoms)",
+  "symptoms": "Leaf symptoms typical of citrus canker",
+  "treatment": "Remove infected leaves; use a recommended fungicide/pesticide as per label; consult a local agriculture expert",
+  "prevention": "Sanitation, crop rotation, resistant varieties, airflow",
+  "severity": "Moderate"
+ },
+ "orange___haunglongbing_citrus_greening": {
+  "plant": "Orange",
+  "disease": "Haunglongbing (Citrus greening)",
+  "healthy": false,
+  "cause": "Bacterium spread by psyllid",
+  "symptoms": "Blotchy mottled yellowing, small lopsided bitter fruit",
+  "treatment": "No cure; remove infected trees, control Asian citrus psyllid",
+  "prevention": "Certified disease-free plants, psyllid monitoring",
+  "severity": "Very high"
+ },
+ "peach___bacterial_spot": {
+  "plant": "Peach",
+  "disease": "Bacterial spot",
+  "healthy": false,
+  "cause": "Bacterium",
+  "symptoms": "Small dark water-soaked spots, yellow halo, leaf drop",
+  "treatment": "Copper sprays, remove infected leaves; avoid working wet plants",
+  "prevention": "Disease-free seed, rotation, drip irrigation",
+  "severity": "High"
+ },
+ "peach___healthy": {
+  "plant": "Peach",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs detected",
+  "treatment": "No treatment needed. Keep regular watering and nutrition.",
+  "prevention": "Monitor weekly, balanced fertiliser, good airflow.",
+  "severity": "None"
+ },
+ "pepper___bacterial_spot": {
+  "plant": "Pepper",
+  "disease": "Bacterial Spot",
+  "healthy": false,
+  "cause": "Bacteria",
+  "symptoms": "Water-soaked spots, ooze, wilting or canker",
+  "treatment": "Remove infected leaves; copper-based bactericide as per label",
+  "prevention": "Avoid overhead watering, disinfect tools, crop rotation",
+  "severity": "High"
+ },
+ "pepper___healthy": {
+  "plant": "Pepper",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs; leaf looks normal",
+  "treatment": "No treatment needed; keep regular watering and nutrition",
+  "prevention": "Clean tools, spacing for airflow, monitor weekly",
+  "severity": "None"
+ },
+ "pomegranate___colletotrichum_spp": {
+  "plant": "Pomegranate",
+  "disease": "Colletotrichum Spp",
+  "healthy": false,
+  "cause": "Fungus/pest (see symptoms)",
+  "symptoms": "Leaf symptoms typical of colletotrichum spp",
+  "treatment": "Remove infected leaves; use a recommended fungicide/pesticide as per label; consult a local agriculture expert",
+  "prevention": "Sanitation, crop rotation, resistant varieties, airflow",
+  "severity": "Moderate"
+ },
+ "pomegranate___ectomyelois_ceratoniae": {
+  "plant": "Pomegranate",
+  "disease": "Ectomyelois Ceratoniae",
+  "healthy": false,
+  "cause": "Fungus/pest (see symptoms)",
+  "symptoms": "Leaf symptoms typical of ectomyelois ceratoniae",
+  "treatment": "Remove infected leaves; use a recommended fungicide/pesticide as per label; consult a local agriculture expert",
+  "prevention": "Sanitation, crop rotation, resistant varieties, airflow",
+  "severity": "Moderate"
+ },
+ "pomegranate___healthy": {
+  "plant": "Pomegranate",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs; leaf looks normal",
+  "treatment": "No treatment needed; keep regular watering and nutrition",
+  "prevention": "Clean tools, spacing for airflow, monitor weekly",
+  "severity": "None"
+ },
+ "pomegranate___sunburn": {
+  "plant": "Pomegranate",
+  "disease": "Sunburn",
+  "healthy": false,
+  "cause": "Fungus/pest (see symptoms)",
+  "symptoms": "Leaf symptoms typical of sunburn",
+  "treatment": "Remove infected leaves; use a recommended fungicide/pesticide as per label; consult a local agriculture expert",
+  "prevention": "Sanitation, crop rotation, resistant varieties, airflow",
+  "severity": "Moderate"
+ },
+ "potato___early_blight": {
+  "plant": "Potato",
+  "disease": "Early blight",
+  "healthy": false,
+  "cause": "Fungus (Alternaria)",
+  "symptoms": "Concentric-ring brown spots on older leaves, yellowing",
+  "treatment": "Chlorothalonil/mancozeb, remove lower infected leaves",
+  "prevention": "Mulch, rotation, stake plants, avoid leaf wetness",
+  "severity": "Moderate"
+ },
+ "potato___healthy": {
+  "plant": "Potato",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs detected",
+  "treatment": "No treatment needed. Keep regular watering and nutrition.",
+  "prevention": "Monitor weekly, balanced fertiliser, good airflow.",
+  "severity": "None"
+ },
+ "potato___late_blight": {
+  "plant": "Potato",
+  "disease": "Late blight",
+  "healthy": false,
+  "cause": "Oomycete (Phytophthora)",
+  "symptoms": "Water-soaked grey-green patches, white mould underside, rapid collapse",
+  "treatment": "Destroy infected plants; chlorothalonil/metalaxyl preventive",
+  "prevention": "Resistant varieties, spacing, avoid overhead water",
+  "severity": "Very high"
+ },
+ "radish___black_leaf_spot": {
+  "plant": "Radish",
+  "disease": "Black Leaf Spot",
+  "healthy": false,
+  "cause": "Fungus/bacteria (leaf spot)",
+  "symptoms": "Circular brown/black spots, sometimes with yellow halo",
+  "treatment": "Remove spotted leaves; mancozeb/copper spray as per label",
+  "prevention": "Mulch, spacing, water at base",
+  "severity": "Moderate"
+ },
+ "radish___downey_mildew": {
+  "plant": "Radish",
+  "disease": "Downey Mildew",
+  "healthy": false,
+  "cause": "Fungus (mildew)",
+  "symptoms": "White/grey powdery or downy growth on leaves",
+  "treatment": "Neem oil or sulfur for powdery mildew; metalaxyl/mancozeb for downy mildew as per label",
+  "prevention": "Airflow, morning watering, remove infected leaves",
+  "severity": "Moderate"
+ },
+ "radish___flea_beetle": {
+  "plant": "Radish",
+  "disease": "Flea Beetle",
+  "healthy": false,
+  "cause": "Fungus/pest (see symptoms)",
+  "symptoms": "Leaf symptoms typical of flea beetle",
+  "treatment": "Remove infected leaves; use a recommended fungicide/pesticide as per label; consult a local agriculture expert",
+  "prevention": "Sanitation, crop rotation, resistant varieties, airflow",
+  "severity": "Moderate"
+ },
+ "radish___healthy": {
+  "plant": "Radish",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs; leaf looks normal",
+  "treatment": "No treatment needed; keep regular watering and nutrition",
+  "prevention": "Clean tools, spacing for airflow, monitor weekly",
+  "severity": "None"
+ },
+ "radish___mosaic_virus": {
+  "plant": "Radish",
+  "disease": "Mosaic Virus",
+  "healthy": false,
+  "cause": "Virus (often spread by whitefly/aphids)",
+  "symptoms": "Mosaic, yellowing, leaf curl or stunting",
+  "treatment": "Remove and destroy infected plants; control whitefly/aphids with neem oil or recommended insecticide",
+  "prevention": "Use virus-free seed/seedlings, insect nets, remove weeds",
+  "severity": "High"
+ },
+ "raspberry___healthy": {
+  "plant": "Raspberry",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs detected",
+  "treatment": "No treatment needed. Keep regular watering and nutrition.",
+  "prevention": "Monitor weekly, balanced fertiliser, good airflow.",
+  "severity": "None"
+ },
+ "rose___black_spot": {
+  "plant": "Rose",
+  "disease": "Black Spot",
+  "healthy": false,
+  "cause": "Fungus/bacteria (leaf spot)",
+  "symptoms": "Circular brown/black spots, sometimes with yellow halo",
+  "treatment": "Remove spotted leaves; mancozeb/copper spray as per label",
+  "prevention": "Mulch, spacing, water at base",
+  "severity": "Moderate"
+ },
+ "rose___downy_mildew": {
+  "plant": "Rose",
+  "disease": "Downy Mildew",
+  "healthy": false,
+  "cause": "Fungus (mildew)",
+  "symptoms": "White/grey powdery or downy growth on leaves",
+  "treatment": "Neem oil or sulfur for powdery mildew; metalaxyl/mancozeb for downy mildew as per label",
+  "prevention": "Airflow, morning watering, remove infected leaves",
+  "severity": "Moderate"
+ },
+ "rose___healthy": {
+  "plant": "Rose",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs; leaf looks normal",
+  "treatment": "No treatment needed; keep regular watering and nutrition",
+  "prevention": "Clean tools, spacing for airflow, monitor weekly",
+  "severity": "None"
+ },
+ "soybean___healthy": {
+  "plant": "Soybean",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs detected",
+  "treatment": "No treatment needed. Keep regular watering and nutrition.",
+  "prevention": "Monitor weekly, balanced fertiliser, good airflow.",
+  "severity": "None"
+ },
+ "spinach___anthracnose": {
+  "plant": "Spinach",
+  "disease": "Anthracnose",
+  "healthy": false,
+  "cause": "Fungus (Colletotrichum)",
+  "symptoms": "Dark sunken spots on leaf/fruit",
+  "treatment": "Prune infected parts; carbendazim/mancozeb as per label",
+  "prevention": "Sanitation, avoid fruit injury, resistant varieties",
+  "severity": "Moderate"
+ },
+ "spinach___bacterial_spot": {
+  "plant": "Spinach",
+  "disease": "Bacterial Spot",
+  "healthy": false,
+  "cause": "Bacteria",
+  "symptoms": "Water-soaked spots, ooze, wilting or canker",
+  "treatment": "Remove infected leaves; copper-based bactericide as per label",
+  "prevention": "Avoid overhead watering, disinfect tools, crop rotation",
+  "severity": "High"
+ },
+ "spinach___downy_mildew": {
+  "plant": "Spinach",
+  "disease": "Downy Mildew",
+  "healthy": false,
+  "cause": "Fungus (mildew)",
+  "symptoms": "White/grey powdery or downy growth on leaves",
+  "treatment": "Neem oil or sulfur for powdery mildew; metalaxyl/mancozeb for downy mildew as per label",
+  "prevention": "Airflow, morning watering, remove infected leaves",
+  "severity": "Moderate"
+ },
+ "spinach___healthy": {
+  "plant": "Spinach",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs; leaf looks normal",
+  "treatment": "No treatment needed; keep regular watering and nutrition",
+  "prevention": "Clean tools, spacing for airflow, monitor weekly",
+  "severity": "None"
+ },
+ "spinach___pest_damage": {
+  "plant": "Spinach",
+  "disease": "Pest Damage",
+  "healthy": false,
+  "cause": "Fungus/pest (see symptoms)",
+  "symptoms": "Leaf symptoms typical of pest damage",
+  "treatment": "Remove infected leaves; use a recommended fungicide/pesticide as per label; consult a local agriculture expert",
+  "prevention": "Sanitation, crop rotation, resistant varieties, airflow",
+  "severity": "Moderate"
+ },
+ "squash___powdery_mildew": {
+  "plant": "Squash",
+  "disease": "Powdery mildew",
+  "healthy": false,
+  "cause": "Fungus",
+  "symptoms": "White powdery patches on leaves/shoots, stunted growth",
+  "treatment": "Sulfur, potassium bicarbonate or triadimefon; prune infected tips",
+  "prevention": "Good airflow, avoid excess nitrogen, morning watering",
+  "severity": "Moderate"
+ },
+ "strawberry___healthy": {
+  "plant": "Strawberry",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs detected",
+  "treatment": "No treatment needed. Keep regular watering and nutrition.",
+  "prevention": "Monitor weekly, balanced fertiliser, good airflow.",
+  "severity": "None"
+ },
+ "strawberry___leaf_scorch": {
+  "plant": "Strawberry",
+  "disease": "Leaf scorch",
+  "healthy": false,
+  "cause": "Fungus",
+  "symptoms": "Purple-red spots merging, leaf edges scorched",
+  "treatment": "Remove infected leaves; captan if severe",
+  "prevention": "Renovate beds, spacing, clean plants",
+  "severity": "Moderate"
+ },
+ "sugarcane___banded_chlorosis": {
+  "plant": "Sugarcane",
+  "disease": "Banded Chlorosis",
+  "healthy": false,
+  "cause": "Fungus/pest (see symptoms)",
+  "symptoms": "Leaf symptoms typical of banded chlorosis",
+  "treatment": "Remove infected leaves; use a recommended fungicide/pesticide as per label; consult a local agriculture expert",
+  "prevention": "Sanitation, crop rotation, resistant varieties, airflow",
+  "severity": "Moderate"
+ },
+ "sugarcane___brown_spot": {
+  "plant": "Sugarcane",
+  "disease": "Brown Spot",
+  "healthy": false,
+  "cause": "Fungus/bacteria (leaf spot)",
+  "symptoms": "Circular brown/black spots, sometimes with yellow halo",
+  "treatment": "Remove spotted leaves; mancozeb/copper spray as per label",
+  "prevention": "Mulch, spacing, water at base",
+  "severity": "Moderate"
+ },
+ "sugarcane___brownrust": {
+  "plant": "Sugarcane",
+  "disease": "Brownrust",
+  "healthy": false,
+  "cause": "Fungus (rust)",
+  "symptoms": "Orange/brown powdery pustules on leaves",
+  "treatment": "Remove infected leaves; triazole or mancozeb fungicide as per label",
+  "prevention": "Resistant varieties, spacing, avoid wet leaves overnight",
+  "severity": "Moderate"
+ },
+ "sugarcane___dried": {
+  "plant": "Sugarcane",
+  "disease": "Dried",
+  "healthy": false,
+  "cause": "Water stress / senescence",
+  "symptoms": "Dry, papery, browning leaves",
+  "treatment": "Check watering and roots; prune dead leaves",
+  "prevention": "Mulch, steady watering",
+  "severity": "Low"
+ },
+ "sugarcane___grassy_shoot": {
+  "plant": "Sugarcane",
+  "disease": "Grassy Shoot",
+  "healthy": false,
+  "cause": "Fungus/pest (see symptoms)",
+  "symptoms": "Leaf symptoms typical of grassy shoot",
+  "treatment": "Remove infected leaves; use a recommended fungicide/pesticide as per label; consult a local agriculture expert",
+  "prevention": "Sanitation, crop rotation, resistant varieties, airflow",
+  "severity": "Moderate"
+ },
+ "sugarcane___healthy": {
+  "plant": "Sugarcane",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs; leaf looks normal",
+  "treatment": "No treatment needed; keep regular watering and nutrition",
+  "prevention": "Clean tools, spacing for airflow, monitor weekly",
+  "severity": "None"
+ },
+ "sugarcane___sett_rot": {
+  "plant": "Sugarcane",
+  "disease": "Sett Rot",
+  "healthy": false,
+  "cause": "Fungus/bacteria (rot)",
+  "symptoms": "Soft, dark, decaying tissue",
+  "treatment": "Cut out rotten parts; fungicide/bactericide as per label; improve drainage",
+  "prevention": "Avoid wounds, sanitation, good drainage",
+  "severity": "High"
+ },
+ "sugarcane___viral_disease": {
+  "plant": "Sugarcane",
+  "disease": "Viral Disease",
+  "healthy": false,
+  "cause": "Disease (unspecified)",
+  "symptoms": "Spots/discolouration on leaf",
+  "treatment": "Remove infected leaves; broad-spectrum fungicide as per label; consult local expert",
+  "prevention": "Sanitation, rotation, airflow",
+  "severity": "Moderate"
+ },
+ "sugarcane___yellow_leaf": {
+  "plant": "Sugarcane",
+  "disease": "Yellow Leaf",
+  "healthy": false,
+  "cause": "Fungus/pest (see symptoms)",
+  "symptoms": "Leaf symptoms typical of yellow leaf",
+  "treatment": "Remove infected leaves; use a recommended fungicide/pesticide as per label; consult a local agriculture expert",
+  "prevention": "Sanitation, crop rotation, resistant varieties, airflow",
+  "severity": "Moderate"
+ },
+ "sunflower___downy_mildew": {
+  "plant": "Sunflower",
+  "disease": "Downy Mildew",
+  "healthy": false,
+  "cause": "Fungus (mildew)",
+  "symptoms": "White/grey powdery or downy growth on leaves",
+  "treatment": "Neem oil or sulfur for powdery mildew; metalaxyl/mancozeb for downy mildew as per label",
+  "prevention": "Airflow, morning watering, remove infected leaves",
+  "severity": "Moderate"
+ },
+ "sunflower___gray_mold": {
+  "plant": "Sunflower",
+  "disease": "Gray Mold",
+  "healthy": false,
+  "cause": "Fungus/pest (see symptoms)",
+  "symptoms": "Leaf symptoms typical of gray mold",
+  "treatment": "Remove infected leaves; use a recommended fungicide/pesticide as per label; consult a local agriculture expert",
+  "prevention": "Sanitation, crop rotation, resistant varieties, airflow",
+  "severity": "Moderate"
+ },
+ "sunflower___healthy": {
+  "plant": "Sunflower",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs; leaf looks normal",
+  "treatment": "No treatment needed; keep regular watering and nutrition",
+  "prevention": "Clean tools, spacing for airflow, monitor weekly",
+  "severity": "None"
+ },
+ "sunflower___leaf_scars": {
+  "plant": "Sunflower",
+  "disease": "Leaf Scars",
+  "healthy": false,
+  "cause": "Fungus/pest (see symptoms)",
+  "symptoms": "Leaf symptoms typical of leaf scars",
+  "treatment": "Remove infected leaves; use a recommended fungicide/pesticide as per label; consult a local agriculture expert",
+  "prevention": "Sanitation, crop rotation, resistant varieties, airflow",
+  "severity": "Moderate"
+ },
+ "taro___early_blight": {
+  "plant": "Taro",
+  "disease": "Early Blight",
+  "healthy": false,
+  "cause": "Fungus/oomycete (blight)",
+  "symptoms": "Rapid browning, burnt-looking leaf areas",
+  "treatment": "Remove infected leaves; mancozeb/chlorothalonil, or metalaxyl for late blight, as per label",
+  "prevention": "Rotation, spacing, avoid overhead watering",
+  "severity": "High"
+ },
+ "taro___healthy": {
+  "plant": "Taro",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs; leaf looks normal",
+  "treatment": "No treatment needed; keep regular watering and nutrition",
+  "prevention": "Clean tools, spacing for airflow, monitor weekly",
+  "severity": "None"
+ },
+ "taro___late_blight": {
+  "plant": "Taro",
+  "disease": "Late Blight",
+  "healthy": false,
+  "cause": "Fungus/oomycete (blight)",
+  "symptoms": "Rapid browning, burnt-looking leaf areas",
+  "treatment": "Remove infected leaves; mancozeb/chlorothalonil, or metalaxyl for late blight, as per label",
+  "prevention": "Rotation, spacing, avoid overhead watering",
+  "severity": "High"
+ },
+ "taro___mid_blight": {
+  "plant": "Taro",
+  "disease": "Mid Blight",
+  "healthy": false,
+  "cause": "Fungus/oomycete (blight)",
+  "symptoms": "Rapid browning, burnt-looking leaf areas",
+  "treatment": "Remove infected leaves; mancozeb/chlorothalonil, or metalaxyl for late blight, as per label",
+  "prevention": "Rotation, spacing, avoid overhead watering",
+  "severity": "High"
+ },
+ "tea___algal_spot": {
+  "plant": "Tea",
+  "disease": "Algal Spot",
+  "healthy": false,
+  "cause": "Fungus/bacteria (leaf spot)",
+  "symptoms": "Circular brown/black spots, sometimes with yellow halo",
+  "treatment": "Remove spotted leaves; mancozeb/copper spray as per label",
+  "prevention": "Mulch, spacing, water at base",
+  "severity": "Moderate"
+ },
+ "tea___brown_blight": {
+  "plant": "Tea",
+  "disease": "Brown Blight",
+  "healthy": false,
+  "cause": "Fungus/oomycete (blight)",
+  "symptoms": "Rapid browning, burnt-looking leaf areas",
+  "treatment": "Remove infected leaves; mancozeb/chlorothalonil, or metalaxyl for late blight, as per label",
+  "prevention": "Rotation, spacing, avoid overhead watering",
+  "severity": "High"
+ },
+ "tea___gray_blight": {
+  "plant": "Tea",
+  "disease": "Gray Blight",
+  "healthy": false,
+  "cause": "Fungus/oomycete (blight)",
+  "symptoms": "Rapid browning, burnt-looking leaf areas",
+  "treatment": "Remove infected leaves; mancozeb/chlorothalonil, or metalaxyl for late blight, as per label",
+  "prevention": "Rotation, spacing, avoid overhead watering",
+  "severity": "High"
+ },
+ "tea___healthy": {
+  "plant": "Tea",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs; leaf looks normal",
+  "treatment": "No treatment needed; keep regular watering and nutrition",
+  "prevention": "Clean tools, spacing for airflow, monitor weekly",
+  "severity": "None"
+ },
+ "tea___helopeltis": {
+  "plant": "Tea",
+  "disease": "Helopeltis",
+  "healthy": false,
+  "cause": "Fungus/pest (see symptoms)",
+  "symptoms": "Leaf symptoms typical of helopeltis",
+  "treatment": "Remove infected leaves; use a recommended fungicide/pesticide as per label; consult a local agriculture expert",
+  "prevention": "Sanitation, crop rotation, resistant varieties, airflow",
+  "severity": "Moderate"
+ },
+ "tea___red_spot": {
+  "plant": "Tea",
+  "disease": "Red Spot",
+  "healthy": false,
+  "cause": "Fungus/bacteria (leaf spot)",
+  "symptoms": "Circular brown/black spots, sometimes with yellow halo",
+  "treatment": "Remove spotted leaves; mancozeb/copper spray as per label",
+  "prevention": "Mulch, spacing, water at base",
+  "severity": "Moderate"
+ },
+ "tomato___bacterial_spot": {
+  "plant": "Tomato",
+  "disease": "Bacterial spot",
+  "healthy": false,
+  "cause": "Bacterium",
+  "symptoms": "Small dark water-soaked spots, yellow halo, leaf drop",
+  "treatment": "Copper sprays, remove infected leaves; avoid working wet plants",
+  "prevention": "Disease-free seed, rotation, drip irrigation",
+  "severity": "High"
+ },
+ "tomato___early_blight": {
+  "plant": "Tomato",
+  "disease": "Early blight",
+  "healthy": false,
+  "cause": "Fungus (Alternaria)",
+  "symptoms": "Concentric-ring brown spots on older leaves, yellowing",
+  "treatment": "Chlorothalonil/mancozeb, remove lower infected leaves",
+  "prevention": "Mulch, rotation, stake plants, avoid leaf wetness",
+  "severity": "Moderate"
+ },
+ "tomato___healthy": {
+  "plant": "Tomato",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "None",
+  "symptoms": "No disease signs detected",
+  "treatment": "No treatment needed. Keep regular watering and nutrition.",
+  "prevention": "Monitor weekly, balanced fertiliser, good airflow.",
+  "severity": "None"
+ },
+ "tomato___late_blight": {
+  "plant": "Tomato",
+  "disease": "Late blight",
+  "healthy": false,
+  "cause": "Oomycete (Phytophthora)",
+  "symptoms": "Water-soaked grey-green patches, white mould underside, rapid collapse",
+  "treatment": "Destroy infected plants; chlorothalonil/metalaxyl preventive",
+  "prevention": "Resistant varieties, spacing, avoid overhead water",
+  "severity": "Very high"
+ },
+ "tomato___leaf_mold": {
+  "plant": "Tomato",
+  "disease": "Leaf Mold",
+  "healthy": false,
+  "cause": "Fungus",
+  "symptoms": "Yellow spots above, olive mould below leaves",
+  "treatment": "Improve ventilation; chlorothalonil/mancozeb",
+  "prevention": "Lower humidity, spacing, resistant varieties",
+  "severity": "Moderate"
+ },
+ "tomato___septoria_leaf_spot": {
+  "plant": "Tomato",
+  "disease": "Septoria leaf spot",
+  "healthy": false,
+  "cause": "Fungus",
+  "symptoms": "Many small circular spots with grey centres, dark borders",
+  "treatment": "Remove infected leaves; chlorothalonil/mancozeb weekly",
+  "prevention": "Mulch, rotation, drip irrigation",
+  "severity": "Moderate"
+ },
+ "tomato___spider_mites_two_spotted_spider_mite": {
+  "plant": "Tomato",
+  "disease": "Spider mites Two-spotted spider mite",
+  "healthy": false,
+  "cause": "Mite pest",
+  "symptoms": "Fine yellow stippling, webbing under leaves",
+  "treatment": "Neem oil/insecticidal soap, miticide if severe; wash leaves",
+  "prevention": "Humidity, predatory mites, avoid broad insecticides",
+  "severity": "Moderate"
+ },
+ "tomato___target_spot": {
+  "plant": "Tomato",
+  "disease": "Target Spot",
+  "healthy": false,
+  "cause": "Fungus",
+  "symptoms": "Brown spots with concentric rings, shot-hole",
+  "treatment": "Chlorothalonil/mancozeb, remove debris",
+  "prevention": "Rotation, spacing, sanitation",
+  "severity": "Moderate"
+ },
+ "tomato___tomato_mosaic_virus": {
+  "plant": "Tomato",
+  "disease": "Tomato mosaic virus",
+  "healthy": false,
+  "cause": "Virus (contact spread)",
+  "symptoms": "Mosaic light/dark green mottling, leaf distortion",
+  "treatment": "No cure; remove plants, disinfect tools/hands",
+  "prevention": "Disease-free seed, hygiene, resistant varieties",
+  "severity": "High"
+ },
+ "tomato___tomato_yellow_leaf_curl_virus": {
+  "plant": "Tomato",
+  "disease": "Tomato Yellow Leaf Curl Virus",
+  "healthy": false,
+  "cause": "Virus spread by whitefly",
+  "symptoms": "Upward curling, yellowing leaf margins, stunting",
+  "treatment": "No cure; remove infected plants, control whitefly (neem/yellow traps)",
+  "prevention": "Resistant varieties, insect nets, weed control",
+  "severity": "Very high"
+ },
+ "turmeric___blotch": {
+  "plant": "Turmeric",
+  "disease": "Blotch",
+  "healthy": false,
+  "cause": "Fungus/pest (see symptoms)",
+  "symptoms": "Leaf symptoms typical of blotch",
+  "treatment": "Remove infected leaves; use a recommended fungicide/pesticide as per label; consult a local agriculture expert",
+  "prevention": "Sanitation, crop rotation, resistant varieties, airflow",
+  "severity": "Moderate"
+ },
+ "ash_gourd___aphid": {
+  "plant": "Ash Gourd",
+  "disease": "Aphid",
+  "healthy": false,
+  "cause": "Insect/mite pest damage",
+  "symptoms": "Aphid: visible pests, holes, mines, webbing or feeding damage on leaf",
+  "treatment": "Remove heavily infested leaves; use neem oil/soap spray first, or a locally recommended insecticide/miticide following label instructions.",
+  "prevention": "Inspect underside of leaves weekly, yellow sticky traps, keep field clean.",
+  "severity": "Moderate"
+ },
+ "ash_gourd___downy_mildew": {
+  "plant": "Ash Gourd",
+  "disease": "Downy Mildew",
+  "healthy": false,
+  "cause": "Fungus / fungal-like pathogen (most common for this pattern)",
+  "symptoms": "Downy Mildew: spots, patches, mould or rotting areas on the leaf",
+  "treatment": "Remove infected leaves and fallen debris; improve airflow; use a locally recommended fungicide (e.g. mancozeb/copper based) following label instructions.",
+  "prevention": "Avoid leaf wetness, spacing for airflow, rotation, resistant varieties where available.",
+  "severity": "Moderate"
+ },
+ "ash_gourd___healthy": {
+  "plant": "Ash Gourd",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "No disease detected",
+  "symptoms": "Leaf looks healthy in the photo",
+  "treatment": "No treatment needed. Keep monitoring the plant.",
+  "prevention": "Balanced watering/fertilizer, clean tools, good airflow.",
+  "severity": "None"
+ },
+ "ash_gourd___leaf_curl": {
+  "plant": "Ash Gourd",
+  "disease": "Leaf Curl",
+  "healthy": false,
+  "cause": "Virus (often spread by whitefly/aphid/thrips insects)",
+  "symptoms": "Leaf Curl pattern: mottling, curling, yellowing or stunted growth",
+  "treatment": "No direct cure for virus. Remove badly infected plants, control whitefly/aphids with yellow sticky traps and recommended insecticide as per local label.",
+  "prevention": "Use clean seed/seedlings, insect nets, remove weeds and infected plants early.",
+  "severity": "High"
+ },
+ "ash_gourd___leaf_miner": {
+  "plant": "Ash Gourd",
+  "disease": "Leaf Miner",
+  "healthy": false,
+  "cause": "Insect/mite pest damage",
+  "symptoms": "Leaf Miner: visible pests, holes, mines, webbing or feeding damage on leaf",
+  "treatment": "Remove heavily infested leaves; use neem oil/soap spray first, or a locally recommended insecticide/miticide following label instructions.",
+  "prevention": "Inspect underside of leaves weekly, yellow sticky traps, keep field clean.",
+  "severity": "Moderate"
+ },
+ "eggplant___healthy": {
+  "plant": "Eggplant",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "No disease detected",
+  "symptoms": "Leaf looks healthy in the photo",
+  "treatment": "No treatment needed. Keep monitoring the plant.",
+  "prevention": "Balanced watering/fertilizer, clean tools, good airflow.",
+  "severity": "None"
+ },
+ "eggplant___insect_pest": {
+  "plant": "Eggplant",
+  "disease": "Insect Pest",
+  "healthy": false,
+  "cause": "Insect/mite pest damage",
+  "symptoms": "Insect Pest: visible pests, holes, mines, webbing or feeding damage on leaf",
+  "treatment": "Remove heavily infested leaves; use neem oil/soap spray first, or a locally recommended insecticide/miticide following label instructions.",
+  "prevention": "Inspect underside of leaves weekly, yellow sticky traps, keep field clean.",
+  "severity": "Moderate"
+ },
+ "eggplant___leaf_spot": {
+  "plant": "Eggplant",
+  "disease": "Leaf Spot",
+  "healthy": false,
+  "cause": "Fungus / fungal-like pathogen (most common for this pattern)",
+  "symptoms": "Leaf Spot: spots, patches, mould or rotting areas on the leaf",
+  "treatment": "Remove infected leaves and fallen debris; improve airflow; use a locally recommended fungicide (e.g. mancozeb/copper based) following label instructions.",
+  "prevention": "Avoid leaf wetness, spacing for airflow, rotation, resistant varieties where available.",
+  "severity": "Moderate"
+ },
+ "eggplant___mosaic_virus": {
+  "plant": "Eggplant",
+  "disease": "Mosaic Virus",
+  "healthy": false,
+  "cause": "Virus (often spread by whitefly/aphid/thrips insects)",
+  "symptoms": "Mosaic Virus pattern: mottling, curling, yellowing or stunted growth",
+  "treatment": "No direct cure for virus. Remove badly infected plants, control whitefly/aphids with yellow sticky traps and recommended insecticide as per local label.",
+  "prevention": "Use clean seed/seedlings, insect nets, remove weeds and infected plants early.",
+  "severity": "High"
+ },
+ "eggplant___white_mold": {
+  "plant": "Eggplant",
+  "disease": "White Mold",
+  "healthy": false,
+  "cause": "Fungus / fungal-like pathogen (most common for this pattern)",
+  "symptoms": "White Mold: spots, patches, mould or rotting areas on the leaf",
+  "treatment": "Remove infected leaves and fallen debris; improve airflow; use a locally recommended fungicide (e.g. mancozeb/copper based) following label instructions.",
+  "prevention": "Avoid leaf wetness, spacing for airflow, rotation, resistant varieties where available.",
+  "severity": "Moderate"
+ },
+ "eggplant___wilt": {
+  "plant": "Eggplant",
+  "disease": "Wilt",
+  "healthy": false,
+  "cause": "Fungus / fungal-like pathogen (most common for this pattern)",
+  "symptoms": "Wilt: spots, patches, mould or rotting areas on the leaf",
+  "treatment": "Remove infected leaves and fallen debris; improve airflow; use a locally recommended fungicide (e.g. mancozeb/copper based) following label instructions.",
+  "prevention": "Avoid leaf wetness, spacing for airflow, rotation, resistant varieties where available.",
+  "severity": "Moderate"
+ },
+ "fig___healthy": {
+  "plant": "Fig",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "No disease detected",
+  "symptoms": "Leaf looks healthy in the photo",
+  "treatment": "No treatment needed. Keep monitoring the plant.",
+  "prevention": "Balanced watering/fertilizer, clean tools, good airflow.",
+  "severity": "None"
+ },
+ "fig___worm_infected": {
+  "plant": "Fig",
+  "disease": "Worm Infected",
+  "healthy": false,
+  "cause": "Insect/mite pest damage",
+  "symptoms": "Worm Infected: visible pests, holes, mines, webbing or feeding damage on leaf",
+  "treatment": "Remove heavily infested leaves; use neem oil/soap spray first, or a locally recommended insecticide/miticide following label instructions.",
+  "prevention": "Inspect underside of leaves weekly, yellow sticky traps, keep field clean.",
+  "severity": "Moderate"
+ },
+ "guava___anthracnose": {
+  "plant": "Guava",
+  "disease": "Anthracnose",
+  "healthy": false,
+  "cause": "Fungus / fungal-like pathogen (most common for this pattern)",
+  "symptoms": "Anthracnose: spots, patches, mould or rotting areas on the leaf",
+  "treatment": "Remove infected leaves and fallen debris; improve airflow; use a locally recommended fungicide (e.g. mancozeb/copper based) following label instructions.",
+  "prevention": "Avoid leaf wetness, spacing for airflow, rotation, resistant varieties where available.",
+  "severity": "Moderate"
+ },
+ "guava___canker": {
+  "plant": "Guava",
+  "disease": "Canker",
+  "healthy": false,
+  "cause": "Fungus / fungal-like pathogen (most common for this pattern)",
+  "symptoms": "Canker: spots, patches, mould or rotting areas on the leaf",
+  "treatment": "Remove infected leaves and fallen debris; improve airflow; use a locally recommended fungicide (e.g. mancozeb/copper based) following label instructions.",
+  "prevention": "Avoid leaf wetness, spacing for airflow, rotation, resistant varieties where available.",
+  "severity": "Moderate"
+ },
+ "guava___healthy": {
+  "plant": "Guava",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "No disease detected",
+  "symptoms": "Leaf looks healthy in the photo",
+  "treatment": "No treatment needed. Keep monitoring the plant.",
+  "prevention": "Balanced watering/fertilizer, clean tools, good airflow.",
+  "severity": "None"
+ },
+ "guava___rust": {
+  "plant": "Guava",
+  "disease": "Rust",
+  "healthy": false,
+  "cause": "Fungus / fungal-like pathogen (most common for this pattern)",
+  "symptoms": "Rust: spots, patches, mould or rotting areas on the leaf",
+  "treatment": "Remove infected leaves and fallen debris; improve airflow; use a locally recommended fungicide (e.g. mancozeb/copper based) following label instructions.",
+  "prevention": "Avoid leaf wetness, spacing for airflow, rotation, resistant varieties where available.",
+  "severity": "Moderate"
+ },
+ "guava___scab": {
+  "plant": "Guava",
+  "disease": "Scab",
+  "healthy": false,
+  "cause": "Fungus / fungal-like pathogen (most common for this pattern)",
+  "symptoms": "Scab: spots, patches, mould or rotting areas on the leaf",
+  "treatment": "Remove infected leaves and fallen debris; improve airflow; use a locally recommended fungicide (e.g. mancozeb/copper based) following label instructions.",
+  "prevention": "Avoid leaf wetness, spacing for airflow, rotation, resistant varieties where available.",
+  "severity": "Moderate"
+ },
+ "jackfruit___algal_leaf_spot": {
+  "plant": "Jackfruit",
+  "disease": "Algal Leaf Spot",
+  "healthy": false,
+  "cause": "Fungus / fungal-like pathogen (most common for this pattern)",
+  "symptoms": "Algal Leaf Spot: spots, patches, mould or rotting areas on the leaf",
+  "treatment": "Remove infected leaves and fallen debris; improve airflow; use a locally recommended fungicide (e.g. mancozeb/copper based) following label instructions.",
+  "prevention": "Avoid leaf wetness, spacing for airflow, rotation, resistant varieties where available.",
+  "severity": "Moderate"
+ },
+ "jackfruit___black_spot": {
+  "plant": "Jackfruit",
+  "disease": "Black Spot",
+  "healthy": false,
+  "cause": "Fungus / fungal-like pathogen (most common for this pattern)",
+  "symptoms": "Black Spot: spots, patches, mould or rotting areas on the leaf",
+  "treatment": "Remove infected leaves and fallen debris; improve airflow; use a locally recommended fungicide (e.g. mancozeb/copper based) following label instructions.",
+  "prevention": "Avoid leaf wetness, spacing for airflow, rotation, resistant varieties where available.",
+  "severity": "Moderate"
+ },
+ "jackfruit___healthy": {
+  "plant": "Jackfruit",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "No disease detected",
+  "symptoms": "Leaf looks healthy in the photo",
+  "treatment": "No treatment needed. Keep monitoring the plant.",
+  "prevention": "Balanced watering/fertilizer, clean tools, good airflow.",
+  "severity": "None"
+ },
+ "lemon___anthracnose": {
+  "plant": "Lemon",
+  "disease": "Anthracnose",
+  "healthy": false,
+  "cause": "Fungus / fungal-like pathogen (most common for this pattern)",
+  "symptoms": "Anthracnose: spots, patches, mould or rotting areas on the leaf",
+  "treatment": "Remove infected leaves and fallen debris; improve airflow; use a locally recommended fungicide (e.g. mancozeb/copper based) following label instructions.",
+  "prevention": "Avoid leaf wetness, spacing for airflow, rotation, resistant varieties where available.",
+  "severity": "Moderate"
+ },
+ "lemon___bacterial_blight": {
+  "plant": "Lemon",
+  "disease": "Bacterial Blight",
+  "healthy": false,
+  "cause": "Bacterium",
+  "symptoms": "Bacterial Blight: water-soaked spots turning brown/black, sometimes yellow halo",
+  "treatment": "Remove infected leaves, avoid overhead watering; copper-based bactericide may help early, follow local label.",
+  "prevention": "Clean seed, crop rotation, disinfect tools, avoid working on wet plants.",
+  "severity": "High"
+ },
+ "lemon___citrus_canker": {
+  "plant": "Lemon",
+  "disease": "Citrus Canker",
+  "healthy": false,
+  "cause": "Fungus / fungal-like pathogen (most common for this pattern)",
+  "symptoms": "Citrus Canker: spots, patches, mould or rotting areas on the leaf",
+  "treatment": "Remove infected leaves and fallen debris; improve airflow; use a locally recommended fungicide (e.g. mancozeb/copper based) following label instructions.",
+  "prevention": "Avoid leaf wetness, spacing for airflow, rotation, resistant varieties where available.",
+  "severity": "Moderate"
+ },
+ "lemon___curl_virus": {
+  "plant": "Lemon",
+  "disease": "Curl Virus",
+  "healthy": false,
+  "cause": "Virus (often spread by whitefly/aphid/thrips insects)",
+  "symptoms": "Curl Virus pattern: mottling, curling, yellowing or stunted growth",
+  "treatment": "No direct cure for virus. Remove badly infected plants, control whitefly/aphids with yellow sticky traps and recommended insecticide as per local label.",
+  "prevention": "Use clean seed/seedlings, insect nets, remove weeds and infected plants early.",
+  "severity": "High"
+ },
+ "lemon___healthy": {
+  "plant": "Lemon",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "No disease detected",
+  "symptoms": "Leaf looks healthy in the photo",
+  "treatment": "No treatment needed. Keep monitoring the plant.",
+  "prevention": "Balanced watering/fertilizer, clean tools, good airflow.",
+  "severity": "None"
+ },
+ "lemon___sooty_mould": {
+  "plant": "Lemon",
+  "disease": "Sooty Mould",
+  "healthy": false,
+  "cause": "Fungus / fungal-like pathogen (most common for this pattern)",
+  "symptoms": "Sooty Mould: spots, patches, mould or rotting areas on the leaf",
+  "treatment": "Remove infected leaves and fallen debris; improve airflow; use a locally recommended fungicide (e.g. mancozeb/copper based) following label instructions.",
+  "prevention": "Avoid leaf wetness, spacing for airflow, rotation, resistant varieties where available.",
+  "severity": "Moderate"
+ },
+ "lemon___spider_mites": {
+  "plant": "Lemon",
+  "disease": "Spider Mites",
+  "healthy": false,
+  "cause": "Insect/mite pest damage",
+  "symptoms": "Spider Mites: visible pests, holes, mines, webbing or feeding damage on leaf",
+  "treatment": "Remove heavily infested leaves; use neem oil/soap spray first, or a locally recommended insecticide/miticide following label instructions.",
+  "prevention": "Inspect underside of leaves weekly, yellow sticky traps, keep field clean.",
+  "severity": "Moderate"
+ },
+ "luffa___alternaria": {
+  "plant": "Luffa",
+  "disease": "Alternaria",
+  "healthy": false,
+  "cause": "Fungus / fungal-like pathogen (most common for this pattern)",
+  "symptoms": "Alternaria: spots, patches, mould or rotting areas on the leaf",
+  "treatment": "Remove infected leaves and fallen debris; improve airflow; use a locally recommended fungicide (e.g. mancozeb/copper based) following label instructions.",
+  "prevention": "Avoid leaf wetness, spacing for airflow, rotation, resistant varieties where available.",
+  "severity": "Moderate"
+ },
+ "luffa___angular_spot": {
+  "plant": "Luffa",
+  "disease": "Angular Spot",
+  "healthy": false,
+  "cause": "Fungus / fungal-like pathogen (most common for this pattern)",
+  "symptoms": "Angular Spot: spots, patches, mould or rotting areas on the leaf",
+  "treatment": "Remove infected leaves and fallen debris; improve airflow; use a locally recommended fungicide (e.g. mancozeb/copper based) following label instructions.",
+  "prevention": "Avoid leaf wetness, spacing for airflow, rotation, resistant varieties where available.",
+  "severity": "Moderate"
+ },
+ "luffa___healthy": {
+  "plant": "Luffa",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "No disease detected",
+  "symptoms": "Leaf looks healthy in the photo",
+  "treatment": "No treatment needed. Keep monitoring the plant.",
+  "prevention": "Balanced watering/fertilizer, clean tools, good airflow.",
+  "severity": "None"
+ },
+ "luffa___holed": {
+  "plant": "Luffa",
+  "disease": "Holed",
+  "healthy": false,
+  "cause": "Insect/mite pest damage",
+  "symptoms": "Holed: visible pests, holes, mines, webbing or feeding damage on leaf",
+  "treatment": "Remove heavily infested leaves; use neem oil/soap spray first, or a locally recommended insecticide/miticide following label instructions.",
+  "prevention": "Inspect underside of leaves weekly, yellow sticky traps, keep field clean.",
+  "severity": "Moderate"
+ },
+ "luffa___mosaic_virus": {
+  "plant": "Luffa",
+  "disease": "Mosaic Virus",
+  "healthy": false,
+  "cause": "Virus (often spread by whitefly/aphid/thrips insects)",
+  "symptoms": "Mosaic Virus pattern: mottling, curling, yellowing or stunted growth",
+  "treatment": "No direct cure for virus. Remove badly infected plants, control whitefly/aphids with yellow sticky traps and recommended insecticide as per local label.",
+  "prevention": "Use clean seed/seedlings, insect nets, remove weeds and infected plants early.",
+  "severity": "High"
+ },
+ "okra___alternaria_leaf_spot": {
+  "plant": "Okra",
+  "disease": "Alternaria Leaf Spot",
+  "healthy": false,
+  "cause": "Fungus / fungal-like pathogen (most common for this pattern)",
+  "symptoms": "Alternaria Leaf Spot: spots, patches, mould or rotting areas on the leaf",
+  "treatment": "Remove infected leaves and fallen debris; improve airflow; use a locally recommended fungicide (e.g. mancozeb/copper based) following label instructions.",
+  "prevention": "Avoid leaf wetness, spacing for airflow, rotation, resistant varieties where available.",
+  "severity": "Moderate"
+ },
+ "okra___cercospora_leaf_spot": {
+  "plant": "Okra",
+  "disease": "Cercospora Leaf Spot",
+  "healthy": false,
+  "cause": "Fungus / fungal-like pathogen (most common for this pattern)",
+  "symptoms": "Cercospora Leaf Spot: spots, patches, mould or rotting areas on the leaf",
+  "treatment": "Remove infected leaves and fallen debris; improve airflow; use a locally recommended fungicide (e.g. mancozeb/copper based) following label instructions.",
+  "prevention": "Avoid leaf wetness, spacing for airflow, rotation, resistant varieties where available.",
+  "severity": "Moderate"
+ },
+ "okra___downy_mildew": {
+  "plant": "Okra",
+  "disease": "Downy Mildew",
+  "healthy": false,
+  "cause": "Fungus / fungal-like pathogen (most common for this pattern)",
+  "symptoms": "Downy Mildew: spots, patches, mould or rotting areas on the leaf",
+  "treatment": "Remove infected leaves and fallen debris; improve airflow; use a locally recommended fungicide (e.g. mancozeb/copper based) following label instructions.",
+  "prevention": "Avoid leaf wetness, spacing for airflow, rotation, resistant varieties where available.",
+  "severity": "Moderate"
+ },
+ "okra___fruit_rot": {
+  "plant": "Okra",
+  "disease": "Fruit Rot",
+  "healthy": false,
+  "cause": "Fungus / fungal-like pathogen (most common for this pattern)",
+  "symptoms": "Fruit Rot: spots, patches, mould or rotting areas on the leaf",
+  "treatment": "Remove infected leaves and fallen debris; improve airflow; use a locally recommended fungicide (e.g. mancozeb/copper based) following label instructions.",
+  "prevention": "Avoid leaf wetness, spacing for airflow, rotation, resistant varieties where available.",
+  "severity": "Moderate"
+ },
+ "okra___healthy": {
+  "plant": "Okra",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "No disease detected",
+  "symptoms": "Leaf looks healthy in the photo",
+  "treatment": "No treatment needed. Keep monitoring the plant.",
+  "prevention": "Balanced watering/fertilizer, clean tools, good airflow.",
+  "severity": "None"
+ },
+ "okra___insects_eaten_leaf": {
+  "plant": "Okra",
+  "disease": "Insects Eaten Leaf",
+  "healthy": false,
+  "cause": "Insect/mite pest damage",
+  "symptoms": "Insects Eaten Leaf: visible pests, holes, mines, webbing or feeding damage on leaf",
+  "treatment": "Remove heavily infested leaves; use neem oil/soap spray first, or a locally recommended insecticide/miticide following label instructions.",
+  "prevention": "Inspect underside of leaves weekly, yellow sticky traps, keep field clean.",
+  "severity": "Moderate"
+ },
+ "okra___leaf_curl": {
+  "plant": "Okra",
+  "disease": "Leaf Curl",
+  "healthy": false,
+  "cause": "Virus (often spread by whitefly/aphid/thrips insects)",
+  "symptoms": "Leaf Curl pattern: mottling, curling, yellowing or stunted growth",
+  "treatment": "No direct cure for virus. Remove badly infected plants, control whitefly/aphids with yellow sticky traps and recommended insecticide as per local label.",
+  "prevention": "Use clean seed/seedlings, insect nets, remove weeds and infected plants early.",
+  "severity": "High"
+ },
+ "okra___leaf_curl_virus": {
+  "plant": "Okra",
+  "disease": "Leaf Curl Virus",
+  "healthy": false,
+  "cause": "Virus (often spread by whitefly/aphid/thrips insects)",
+  "symptoms": "Leaf Curl Virus pattern: mottling, curling, yellowing or stunted growth",
+  "treatment": "No direct cure for virus. Remove badly infected plants, control whitefly/aphids with yellow sticky traps and recommended insecticide as per local label.",
+  "prevention": "Use clean seed/seedlings, insect nets, remove weeds and infected plants early.",
+  "severity": "High"
+ },
+ "okra___leaf_spot": {
+  "plant": "Okra",
+  "disease": "Leaf Spot",
+  "healthy": false,
+  "cause": "Fungus / fungal-like pathogen (most common for this pattern)",
+  "symptoms": "Leaf Spot: spots, patches, mould or rotting areas on the leaf",
+  "treatment": "Remove infected leaves and fallen debris; improve airflow; use a locally recommended fungicide (e.g. mancozeb/copper based) following label instructions.",
+  "prevention": "Avoid leaf wetness, spacing for airflow, rotation, resistant varieties where available.",
+  "severity": "Moderate"
+ },
+ "okra___phyllosticta_leaf_spot": {
+  "plant": "Okra",
+  "disease": "Phyllosticta Leaf Spot",
+  "healthy": false,
+  "cause": "Fungus / fungal-like pathogen (most common for this pattern)",
+  "symptoms": "Phyllosticta Leaf Spot: spots, patches, mould or rotting areas on the leaf",
+  "treatment": "Remove infected leaves and fallen debris; improve airflow; use a locally recommended fungicide (e.g. mancozeb/copper based) following label instructions.",
+  "prevention": "Avoid leaf wetness, spacing for airflow, rotation, resistant varieties where available.",
+  "severity": "Moderate"
+ },
+ "okra___yellow_vein_mosaic_virus": {
+  "plant": "Okra",
+  "disease": "Yellow Vein Mosaic Virus",
+  "healthy": false,
+  "cause": "Virus (often spread by whitefly/aphid/thrips insects)",
+  "symptoms": "Yellow Vein Mosaic Virus pattern: mottling, curling, yellowing or stunted growth",
+  "treatment": "No direct cure for virus. Remove badly infected plants, control whitefly/aphids with yellow sticky traps and recommended insecticide as per local label.",
+  "prevention": "Use clean seed/seedlings, insect nets, remove weeds and infected plants early.",
+  "severity": "High"
+ },
+ "onion___healthy": {
+  "plant": "Onion",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "No disease detected",
+  "symptoms": "Leaf looks healthy in the photo",
+  "treatment": "No treatment needed. Keep monitoring the plant.",
+  "prevention": "Balanced watering/fertilizer, clean tools, good airflow.",
+  "severity": "None"
+ },
+ "onion___iris_yellow_virus": {
+  "plant": "Onion",
+  "disease": "Iris Yellow Virus",
+  "healthy": false,
+  "cause": "Virus (often spread by whitefly/aphid/thrips insects)",
+  "symptoms": "Iris Yellow Virus pattern: mottling, curling, yellowing or stunted growth",
+  "treatment": "No direct cure for virus. Remove badly infected plants, control whitefly/aphids with yellow sticky traps and recommended insecticide as per local label.",
+  "prevention": "Use clean seed/seedlings, insect nets, remove weeds and infected plants early.",
+  "severity": "High"
+ },
+ "onion___stemphylium_colletotrichum_leaf_blight": {
+  "plant": "Onion",
+  "disease": "Stemphylium Colletotrichum Leaf Blight",
+  "healthy": false,
+  "cause": "Fungus / fungal-like pathogen (most common for this pattern)",
+  "symptoms": "Stemphylium Colletotrichum Leaf Blight: spots, patches, mould or rotting areas on the leaf",
+  "treatment": "Remove infected leaves and fallen debris; improve airflow; use a locally recommended fungicide (e.g. mancozeb/copper based) following label instructions.",
+  "prevention": "Avoid leaf wetness, spacing for airflow, rotation, resistant varieties where available.",
+  "severity": "Moderate"
+ },
+ "papaya___healthy": {
+  "plant": "Papaya",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "No disease detected",
+  "symptoms": "Leaf looks healthy in the photo",
+  "treatment": "No treatment needed. Keep monitoring the plant.",
+  "prevention": "Balanced watering/fertilizer, clean tools, good airflow.",
+  "severity": "None"
+ },
+ "papaya___leaf_curl": {
+  "plant": "Papaya",
+  "disease": "Leaf Curl",
+  "healthy": false,
+  "cause": "Virus (often spread by whitefly/aphid/thrips insects)",
+  "symptoms": "Leaf Curl pattern: mottling, curling, yellowing or stunted growth",
+  "treatment": "No direct cure for virus. Remove badly infected plants, control whitefly/aphids with yellow sticky traps and recommended insecticide as per local label.",
+  "prevention": "Use clean seed/seedlings, insect nets, remove weeds and infected plants early.",
+  "severity": "High"
+ },
+ "papaya___mealybug": {
+  "plant": "Papaya",
+  "disease": "Mealybug",
+  "healthy": false,
+  "cause": "Insect/mite pest damage",
+  "symptoms": "Mealybug: visible pests, holes, mines, webbing or feeding damage on leaf",
+  "treatment": "Remove heavily infested leaves; use neem oil/soap spray first, or a locally recommended insecticide/miticide following label instructions.",
+  "prevention": "Inspect underside of leaves weekly, yellow sticky traps, keep field clean.",
+  "severity": "Moderate"
+ },
+ "papaya___mite_disease": {
+  "plant": "Papaya",
+  "disease": "Mite Disease",
+  "healthy": false,
+  "cause": "Insect/mite pest damage",
+  "symptoms": "Mite Disease: visible pests, holes, mines, webbing or feeding damage on leaf",
+  "treatment": "Remove heavily infested leaves; use neem oil/soap spray first, or a locally recommended insecticide/miticide following label instructions.",
+  "prevention": "Inspect underside of leaves weekly, yellow sticky traps, keep field clean.",
+  "severity": "Moderate"
+ },
+ "papaya___mosaic": {
+  "plant": "Papaya",
+  "disease": "Mosaic",
+  "healthy": false,
+  "cause": "Virus (often spread by whitefly/aphid/thrips insects)",
+  "symptoms": "Mosaic pattern: mottling, curling, yellowing or stunted growth",
+  "treatment": "No direct cure for virus. Remove badly infected plants, control whitefly/aphids with yellow sticky traps and recommended insecticide as per local label.",
+  "prevention": "Use clean seed/seedlings, insect nets, remove weeds and infected plants early.",
+  "severity": "High"
+ },
+ "papaya___ring_spot": {
+  "plant": "Papaya",
+  "disease": "Ring Spot",
+  "healthy": false,
+  "cause": "Fungus / fungal-like pathogen (most common for this pattern)",
+  "symptoms": "Ring Spot: spots, patches, mould or rotting areas on the leaf",
+  "treatment": "Remove infected leaves and fallen debris; improve airflow; use a locally recommended fungicide (e.g. mancozeb/copper based) following label instructions.",
+  "prevention": "Avoid leaf wetness, spacing for airflow, rotation, resistant varieties where available.",
+  "severity": "Moderate"
+ },
+ "pea___downy_mildew": {
+  "plant": "Pea",
+  "disease": "Downy Mildew",
+  "healthy": false,
+  "cause": "Fungus / fungal-like pathogen (most common for this pattern)",
+  "symptoms": "Downy Mildew: spots, patches, mould or rotting areas on the leaf",
+  "treatment": "Remove infected leaves and fallen debris; improve airflow; use a locally recommended fungicide (e.g. mancozeb/copper based) following label instructions.",
+  "prevention": "Avoid leaf wetness, spacing for airflow, rotation, resistant varieties where available.",
+  "severity": "Moderate"
+ },
+ "pea___healthy": {
+  "plant": "Pea",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "No disease detected",
+  "symptoms": "Leaf looks healthy in the photo",
+  "treatment": "No treatment needed. Keep monitoring the plant.",
+  "prevention": "Balanced watering/fertilizer, clean tools, good airflow.",
+  "severity": "None"
+ },
+ "pea___leaf_miner": {
+  "plant": "Pea",
+  "disease": "Leaf Miner",
+  "healthy": false,
+  "cause": "Insect/mite pest damage",
+  "symptoms": "Leaf Miner: visible pests, holes, mines, webbing or feeding damage on leaf",
+  "treatment": "Remove heavily infested leaves; use neem oil/soap spray first, or a locally recommended insecticide/miticide following label instructions.",
+  "prevention": "Inspect underside of leaves weekly, yellow sticky traps, keep field clean.",
+  "severity": "Moderate"
+ },
+ "pea___powdery_mildew": {
+  "plant": "Pea",
+  "disease": "Powdery Mildew",
+  "healthy": false,
+  "cause": "Fungus / fungal-like pathogen (most common for this pattern)",
+  "symptoms": "Powdery Mildew: spots, patches, mould or rotting areas on the leaf",
+  "treatment": "Remove infected leaves and fallen debris; improve airflow; use a locally recommended fungicide (e.g. mancozeb/copper based) following label instructions.",
+  "prevention": "Avoid leaf wetness, spacing for airflow, rotation, resistant varieties where available.",
+  "severity": "Moderate"
+ },
+ "rice___blast": {
+  "plant": "Rice",
+  "disease": "Blast",
+  "healthy": false,
+  "cause": "Fungus / fungal-like pathogen (most common for this pattern)",
+  "symptoms": "Blast: spots, patches, mould or rotting areas on the leaf",
+  "treatment": "Remove infected leaves and fallen debris; improve airflow; use a locally recommended fungicide (e.g. mancozeb/copper based) following label instructions.",
+  "prevention": "Avoid leaf wetness, spacing for airflow, rotation, resistant varieties where available.",
+  "severity": "Moderate"
+ },
+ "rice___healthy": {
+  "plant": "Rice",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "No disease detected",
+  "symptoms": "Leaf looks healthy in the photo",
+  "treatment": "No treatment needed. Keep monitoring the plant.",
+  "prevention": "Balanced watering/fertilizer, clean tools, good airflow.",
+  "severity": "None"
+ },
+ "rice___leaf_scald": {
+  "plant": "Rice",
+  "disease": "Leaf Scald",
+  "healthy": false,
+  "cause": "Fungus / fungal-like pathogen (most common for this pattern)",
+  "symptoms": "Leaf Scald: spots, patches, mould or rotting areas on the leaf",
+  "treatment": "Remove infected leaves and fallen debris; improve airflow; use a locally recommended fungicide (e.g. mancozeb/copper based) following label instructions.",
+  "prevention": "Avoid leaf wetness, spacing for airflow, rotation, resistant varieties where available.",
+  "severity": "Moderate"
+ },
+ "rice___stripes": {
+  "plant": "Rice",
+  "disease": "Stripes",
+  "healthy": false,
+  "cause": "Fungus / fungal-like pathogen (most common for this pattern)",
+  "symptoms": "Stripes: spots, patches, mould or rotting areas on the leaf",
+  "treatment": "Remove infected leaves and fallen debris; improve airflow; use a locally recommended fungicide (e.g. mancozeb/copper based) following label instructions.",
+  "prevention": "Avoid leaf wetness, spacing for airflow, rotation, resistant varieties where available.",
+  "severity": "Moderate"
+ },
+ "rice___tungro": {
+  "plant": "Rice",
+  "disease": "Tungro",
+  "healthy": false,
+  "cause": "Virus (often spread by whitefly/aphid/thrips insects)",
+  "symptoms": "Tungro pattern: mottling, curling, yellowing or stunted growth",
+  "treatment": "No direct cure for virus. Remove badly infected plants, control whitefly/aphids with yellow sticky traps and recommended insecticide as per local label.",
+  "prevention": "Use clean seed/seedlings, insect nets, remove weeds and infected plants early.",
+  "severity": "High"
+ },
+ "watermelon___anthracnose": {
+  "plant": "Watermelon",
+  "disease": "Anthracnose",
+  "healthy": false,
+  "cause": "Fungus / fungal-like pathogen (most common for this pattern)",
+  "symptoms": "Anthracnose: spots, patches, mould or rotting areas on the leaf",
+  "treatment": "Remove infected leaves and fallen debris; improve airflow; use a locally recommended fungicide (e.g. mancozeb/copper based) following label instructions.",
+  "prevention": "Avoid leaf wetness, spacing for airflow, rotation, resistant varieties where available.",
+  "severity": "Moderate"
+ },
+ "watermelon___downy_mildew": {
+  "plant": "Watermelon",
+  "disease": "Downy Mildew",
+  "healthy": false,
+  "cause": "Fungus / fungal-like pathogen (most common for this pattern)",
+  "symptoms": "Downy Mildew: spots, patches, mould or rotting areas on the leaf",
+  "treatment": "Remove infected leaves and fallen debris; improve airflow; use a locally recommended fungicide (e.g. mancozeb/copper based) following label instructions.",
+  "prevention": "Avoid leaf wetness, spacing for airflow, rotation, resistant varieties where available.",
+  "severity": "Moderate"
+ },
+ "watermelon___healthy": {
+  "plant": "Watermelon",
+  "disease": "Healthy",
+  "healthy": true,
+  "cause": "No disease detected",
+  "symptoms": "Leaf looks healthy in the photo",
+  "treatment": "No treatment needed. Keep monitoring the plant.",
+  "prevention": "Balanced watering/fertilizer, clean tools, good airflow.",
+  "severity": "None"
+ },
+ "watermelon___mosaic_virus": {
+  "plant": "Watermelon",
+  "disease": "Mosaic Virus",
+  "healthy": false,
+  "cause": "Virus (often spread by whitefly/aphid/thrips insects)",
+  "symptoms": "Mosaic Virus pattern: mottling, curling, yellowing or stunted growth",
+  "treatment": "No direct cure for virus. Remove badly infected plants, control whitefly/aphids with yellow sticky traps and recommended insecticide as per local label.",
+  "prevention": "Use clean seed/seedlings, insect nets, remove weeds and infected plants early.",
+  "severity": "High"
+ }
+}
